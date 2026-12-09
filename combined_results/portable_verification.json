@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "selection": "B",
+      "data_entries": 227,
+      "saved_objective_abs_difference": 0.0,
+      "independent_histogram_max_abs_difference": 9.325873406851315e-13,
+      "gradient_max_abs_difference": 1.0776041392546176e-08
+    },
+    {
+      "selection": "M18",
+      "data_entries": 187,
+      "saved_objective_abs_difference": 0.0,
+      "independent_histogram_max_abs_difference": 7.780442956573097e-13,
+      "gradient_max_abs_difference": 9.135924017300567e-09
+    },
+    {
+      "selection": "N",
+      "data_entries": 101,
+      "saved_objective_abs_difference": 0.0,
+      "independent_histogram_max_abs_difference": 9.492406860545088e-14,
+      "gradient_max_abs_difference": 3.739451415185613e-09
+    },
+    {
+      "selection": "Q",
+      "data_entries": 110,
+      "saved_objective_abs_difference": 0.0,
+      "independent_histogram_max_abs_difference": 1.0036416142611415e-13,
+      "gradient_max_abs_difference": 4.422421540084542e-09
+    },
+    {
+      "selection": "Tree03",
+      "data_entries": 155,
+      "saved_objective_abs_difference": 0.0,
+      "independent_histogram_max_abs_difference": 4.57744953052952e-13,
+      "gradient_max_abs_difference": 7.212527464162122e-09
+    },
+    {
+      "selection": "Tree05",
+      "data_entries": 79,
+      "saved_objective_abs_difference": 0.0,
+      "independent_histogram_max_abs_difference": 8.526512829121202e-14,
+      "gradient_max_abs_difference": 3.116065627750686e-09
+    }
+  ],
+  "scope": "Saved-parameter evaluation and numerical implementation checks, not proof of global minima or model adequacy."
+}

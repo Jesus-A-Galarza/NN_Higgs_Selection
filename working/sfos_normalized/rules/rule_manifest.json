@@ -1,0 +1,19 @@
+{
+  "training_signature": "e5e69fc7096626bbda71c473bdc90cd80a330964042ddd7ffb0b0efc30ca7eb6",
+  "seed": 42,
+  "artifacts": {
+    "t_0p000.joblib": "7d77c1a4470095307e0258da61938f7d33e963eaccb600e84836d40887925706",
+    "t_0p100.joblib": "8b4fb430a559f35b0630138eaf05b05cab36c8b6946dbb2e8938b05891cf5e32",
+    "t_0p200.joblib": "6e3bd51fa84fbd5ee504438f8e334ab68512ec020c8ba282d8697a6e0f55657e",
+    "t_0p300.joblib": "ced5dfd40b5de7d41b3cb048b34af06cacc2e1852eb0d7dc2c83493477b63011",
+    "t_0p400.joblib": "e3cf980b039d3acb4355c1295fd8f67be7370336cc8c2fe452a8444a130749da",
+    "t_0p500.joblib": "195eccbffa0b587e0def7e0aeef119a4f46b459951123646ad97d82fd215ad41",
+    "t_0p600.joblib": "6f8cf99f441a4e9b43ef9c5b6f8fd2eb548a450f7e2b62702b8c1325c3d246ee",
+    "t_0p700.joblib": "5f2cefd4fe60648c5a354d520d0707280ac32cb90348e3eb5b3dec24a148c508",
+    "t_0p800.joblib": "36cd0bdb9f6dd3cb1d8df3ba9e5494bc55dfddf25b1f9cdd1a6784e60049d379",
+    "t_0p900.joblib": "50ed5523341d35d4662ae0f1fb7b5b1f49475c39df4424399791392ef16b1429",
+    "t_1p000.joblib": "b89a590e66a57cf5bb6b8a79b19c98ca9ceff2aa52a30b13fafdef247a9558ef"
+  },
+  "test_policy": "Test is not loaded or evaluated by this script.",
+  "limitation": "These cuts approximate NN decisions; fidelity is not Higgs/background accuracy or proof of optimal cuts."
+}

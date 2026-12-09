@@ -1,0 +1,12 @@
+{
+  "MC_entries": 999345,
+  "data_entries": 1970,
+  "validation_entries": 199869,
+  "test_entries": 199869,
+  "legacy_test_efficiencies_reproduced": true,
+  "legacy_collision_counts_reproduced": true,
+  "NN_validation_score_max_difference": 1.3572476476042539e-14,
+  "new_cut_rules_frozen_before_test_and_fit": true,
+  "baseline_extension": "For the new common 80-250 GeV comparison all selections use B without m4l>100.",
+  "template_policy": "Primary comparison uses held-out-test MC with weights multiplied by 5 and common 2 GeV bins. Notebook reproduction separately uses all MC and original 1 GeV bins."
+}

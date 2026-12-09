@@ -1,0 +1,41 @@
+{
+  "purpose": "Combine NN-derived explicit cuts with a common six-category likelihood evaluation.",
+  "primary_candidate": "M18",
+  "selection_policy": "Existing 18 GeV proposal is frozen. Tree03 is the archived interpretable rule with the largest validation S/sqrt(B) proxy among nontrivial supplied trees. Tree05 is an explicitly labeled stricter diagnostic. No thresholds will be chosen from test or collision fits.",
+  "baseline": "Electron pT>7 GeV and abs(eta)<2.5; muon pT>5 GeV and abs(eta)<2.4; two disjoint SFOS pairs; 40<mZ1<120 and 12<mZ2<120 GeV; Z1 closest to 91.1876 GeV. No m4l>100 requirement in the common 80-250 GeV likelihood.",
+  "selection_names": [
+    "B",
+    "M18",
+    "Tree03",
+    "Tree05",
+    "N",
+    "Q"
+  ],
+  "M18": "B and mZ2>18 GeV, without an NN-score requirement",
+  "Tree03": "B and the OR of class-1 leaves in the SFOS t_0p300.json, with float32 comparisons",
+  "Tree05": "B and the OR of class-1 leaves in the SFOS t_0p500.json, with float32 comparisons",
+  "optional_neural_comparators": "NN0 reconstructed and verified against all 199869 validation scores with max error 1.36e-14. Add N=B and s>0.5026272261738225; Q=B and s>0.38973811119896207 and mZ2>18. All new 80-250 GeV comparisons use the same B without the old m4l>100 condition. Original 120-130 efficiencies and 110-160 fits are unchanged by this common-baseline extension.",
+  "efficiency_region_GeV": [
+    120,
+    130
+  ],
+  "efficiency_denominator": "Common B on the same MC subset, identical to old K in the 120-130 GeV window",
+  "fit_range_GeV": [
+    80,
+    250
+  ],
+  "bin_width_GeV": 2,
+  "binning_amendment": "After the nominal-MC support audit, use the same 2 GeV bins for every primary cut comparison. Held-out 1 GeV templates have two signal-only bins for Q and one for Tree03, which force the Asimov background-only fit to move nuisance parameters to gain support. All 2 GeV and 5 GeV templates have nominal background support. Preserve the original 1 GeV results and the 1/2/5 GeV expected comparison. This changes no cuts or NN thresholds.",
+  "primary_templates": "Reserved test MC only, with each original physical weight multiplied by 5 for the preassigned one-in-five fold. Reproduce the notebook baseline separately with all MC and original 1 GeV bins.",
+  "fit_categories": [
+    "2011_4e",
+    "2011_2e2mu",
+    "2011_4mu",
+    "2012_4e",
+    "2012_2e2mu",
+    "2012_4mu"
+  ],
+  "fit_model": "Direct weighted MC histograms and exact electron/muon momentum-scale shifts, Higgs template translation, signal strength, common background factor, linear efficiency and DY factors, and the five independent unit-Gaussian constraints in notebook pages 22-24.",
+  "expected_comparison": "Profile the background-only model on a nominal mu=beta=1, mH=125 GeV Asimov spectrum for each frozen selection. Report this expected sensitivity separately from observed data fluctuations.",
+  "limitations": "Original test has been inspected in earlier work. New frozen-cut evaluations are follow-up checks, not a newly blinded experiment. No finite-MC nuisance or additional resolution nuisance is silently added. Report empty-bin support and numerical stability before interpreting a likelihood."
+}

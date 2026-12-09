@@ -1,0 +1,68 @@
+[
+  {
+    "file": "mass_templates_and_data.csv",
+    "source": "source_materials/postpaper_frozen_test/mass_templates_and_data.csv",
+    "sha256": "7db9feaf1800955efb952892e29e408f0fcff5e9e89399f836c716d736d6c059"
+  },
+  {
+    "file": "mc_template_covariances.npz",
+    "source": "source_materials/postpaper_frozen_test/mc_template_covariances.npz",
+    "sha256": "fa723a955f6b2215649654298377f9b5180892fd027208929a7ab7c2d4f855ce"
+  },
+  {
+    "file": "evaluation_audit.json",
+    "source": "source_materials/postpaper_frozen_test/evaluation_audit.json",
+    "sha256": "391b1de10f922e6c11de5871ffed04ee137ce8bbed4ff9cdd8bcaced3933e195"
+  },
+  {
+    "file": "conditional_mass_fits.json",
+    "source": "source_materials/Frozen_test_review/Frozen_test_review/results/conditional_mass_fits.json",
+    "sha256": "f8578bbb91b9ad25453cbc97d16a1a18d4ea3c87511f586fad09fd5d4deaf3fb"
+  },
+  {
+    "file": "review_summary.json",
+    "source": "source_materials/Frozen_test_review/Frozen_test_review/results/review_summary.json",
+    "sha256": "5cd775babe808d3904630551bbb1ef09596e8c91c903575740a3a904a133582e"
+  },
+  {
+    "file": "test_efficiencies.csv",
+    "source": "source_materials/Frozen_test_review/Frozen_test_review/results/test_efficiencies.csv",
+    "sha256": "937326606d29d3aa5a7fe19bcb1d5ae121700837ca4f41066baa1873543bad7d"
+  },
+  {
+    "file": "z_control_summary.csv",
+    "source": "source_materials/Frozen_test_review/Frozen_test_review/results/z_control_summary.csv",
+    "sha256": "2031c982ef5403e4f15b29862edaf87fdda8f0a9720fee806fb40c1058d37b61"
+  },
+  {
+    "file": "recommended_selection.json",
+    "source": "source_materials/PostPaper_cut_study/PostPaper_cut_study/recommended_selection.json",
+    "sha256": "e448008eb17a6fcf87c60da661cc381fcec22fdbb00cb7c48ec343c988807094"
+  },
+  {
+    "file": "selection_metrics.csv",
+    "source": "source_materials/PostPaper_cut_study/PostPaper_cut_study/results/selection_metrics.csv",
+    "sha256": "853623b6cb96d062549d41cce0172eeaa4fe26fc6c237de80c1c6607b0d616f3"
+  },
+  {
+    "file": "mass_spectra.csv",
+    "source": "source_materials/PostPaper_cut_study/PostPaper_cut_study/results/mass_spectra.csv",
+    "sha256": "ab30c3739f5c7286791b1d90c0ed28947df6a5d2a37444d072d94462d26f4ef8"
+  },
+  {
+    "file": "bootstrap_intervals.json",
+    "source": "source_materials/PostPaper_cut_study/PostPaper_cut_study/results/bootstrap_intervals.json",
+    "sha256": "6f2ebcfdc23fd1f21695d89cc7e8c09d836e97648ab9070c3fec2580ce71762d"
+  },
+  {
+    "file": "summary_table.csv",
+    "source": "source_materials/PostPaper_cut_study/PostPaper_cut_study/results/summary_table.csv",
+    "sha256": "6c128a2c73c39aa3877e6f12ff8a60ad03a6700bf677d20f89ff33cb50410997"
+  },
+  {
+    "file": "initial_matched_comparison.csv",
+    "source": "source_materials/sfos_cut_review/comparison\\matched_operating_points.csv",
+    "source_sha256": "be0e5cca9ec69afab073e03ff36ffa8833f675f52079a8d1a0cf4ce6f187cc95",
+    "transformation": "Rows for higgs_window, target paper, and methods nn0/pt_nn0/pt_nnp; no values changed."
+  }
+]

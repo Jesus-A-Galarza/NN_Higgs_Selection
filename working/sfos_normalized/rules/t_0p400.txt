@@ -1,0 +1,27 @@
+Approximate NN0 explanation for t=0.4. Class 1 = NN pass, class 0 = NN fail.
+At t=0 all baseline rows pass. The tree is not the NN's exact selection.
+Inputs are dimensionless ratios, eta, dR and channel indicators.
+Missing pair masses are imputed with training medians.
+
+|--- dR_rank14 <= 2.183071
+|   |--- pt3_over_m4l <= 0.093267
+|   |   |--- mZ1_over_m4l <= 0.819810
+|   |   |   |--- class: 0
+|   |   |--- mZ1_over_m4l >  0.819810
+|   |   |   |--- class: 0
+|   |--- pt3_over_m4l >  0.093267
+|   |   |--- pt1_over_m4l <= 0.310942
+|   |   |   |--- class: 1
+|   |   |--- pt1_over_m4l >  0.310942
+|   |   |   |--- class: 1
+|--- dR_rank14 >  2.183071
+|   |--- dR_rank13 <= 1.984671
+|   |   |--- pt1_over_m4l <= 0.321542
+|   |   |   |--- class: 0
+|   |   |--- pt1_over_m4l >  0.321542
+|   |   |   |--- class: 1
+|   |--- dR_rank13 >  1.984671
+|   |   |--- dR_rank12 <= 2.601964
+|   |   |   |--- class: 0
+|   |   |--- dR_rank12 >  2.601964
+|   |   |   |--- class: 0

@@ -1,0 +1,67 @@
+{
+  "threshold": 1.0,
+  "features": [
+    "mZ1_over_m4l",
+    "mZ2_over_m4l",
+    "pt1_over_m4l",
+    "eta_rank1",
+    "pt2_over_m4l",
+    "eta_rank2",
+    "pt3_over_m4l",
+    "eta_rank3",
+    "pt4_over_m4l",
+    "eta_rank4",
+    "dR_rank12",
+    "dR_rank13",
+    "dR_rank14",
+    "dR_rank23",
+    "dR_rank24",
+    "dR_rank34",
+    "is_4e",
+    "is_4mu",
+    "is_2e2mu"
+  ],
+  "validation_metrics": {
+    "threshold": 1.0,
+    "validation_fidelity": 1.0,
+    "nn_fail_recall": 1.0,
+    "nn_pass_recall": null,
+    "balanced_fidelity": 1.0,
+    "fitted_on": "train",
+    "teacher": "NN0 pass/fail",
+    "nn_eff_higgs": 0.0,
+    "tree_eff_higgs": 0.0,
+    "nn_eff_background": 0.0,
+    "tree_eff_background": 0.0
+  },
+  "imputation_medians": {
+    "mZ1_over_m4l": 0.5606499156719673,
+    "mZ2_over_m4l": 0.19194102193346696,
+    "pt1_over_m4l": 0.35310223952829534,
+    "eta_rank1": -0.000924,
+    "pt2_over_m4l": 0.24532916778521452,
+    "eta_rank2": -0.000565009,
+    "pt3_over_m4l": 0.14586906754388657,
+    "eta_rank3": -0.00062407,
+    "pt4_over_m4l": 0.08314553241975534,
+    "eta_rank4": -0.00133793,
+    "dR_rank12": 2.869804653522328,
+    "dR_rank13": 2.498254463108192,
+    "dR_rank14": 2.418534473655974,
+    "dR_rank23": 1.8061934047426926,
+    "dR_rank24": 1.846931405313259,
+    "dR_rank34": 1.7885583947436468,
+    "is_4e": 0.0,
+    "is_4mu": 0.0,
+    "is_2e2mu": 0.0
+  },
+  "rules_OR": [
+    {
+      "class": 0,
+      "meaning": "NN fail",
+      "conditions_AND": [],
+      "weighted_entries": 599607.0
+    }
+  ],
+  "interpretation": "AND within a leaf, OR across pass leaves, after median imputation. Tree splits use scikit-learn float32 feature comparisons; approximate explanation only."
+}

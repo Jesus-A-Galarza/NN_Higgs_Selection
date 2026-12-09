@@ -1,0 +1,830 @@
+[
+  {
+    "partition": "internal_check",
+    "selection": "paper",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      1.0,
+      1.0
+    ],
+    "signal_retention_95": [
+      1.0,
+      1.0
+    ],
+    "background_retention_68": [
+      1.0,
+      1.0
+    ],
+    "background_retention_95": [
+      1.0,
+      1.0
+    ],
+    "background_reduction_vs_nn0_68": [
+      -1.2468140983296623,
+      -1.023341340874264
+    ],
+    "background_reduction_vs_nn0_95": [
+      -1.3665339945215529,
+      -0.932311154561575
+    ],
+    "signal_difference_vs_nn0_68": [
+      0.1989955343627083,
+      0.21145605548189836
+    ],
+    "signal_difference_vs_nn0_95": [
+      0.1929053641253912,
+      0.21796136623133863
+    ],
+    "purity_gain_vs_nn0_68": [
+      0.5604978278031296,
+      0.6223415214607239
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.5308218647662166,
+      0.65167657442658
+    ]
+  },
+  {
+    "partition": "internal_check",
+    "selection": "nn0_reference_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7885439445181016,
+      0.8010044656372917
+    ],
+    "signal_retention_95": [
+      0.7820386337686613,
+      0.8070946358746088
+    ],
+    "background_retention_68": [
+      0.44507465547254604,
+      0.4942319814530324
+    ],
+    "background_retention_95": [
+      0.42255890081712844,
+      0.5175149963118291
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.0,
+      0.0
+    ],
+    "background_reduction_vs_nn0_95": [
+      0.0,
+      0.0
+    ],
+    "signal_difference_vs_nn0_68": [
+      0.0,
+      0.0
+    ],
+    "signal_difference_vs_nn0_95": [
+      0.0,
+      0.0
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.0,
+      1.0
+    ],
+    "purity_gain_vs_nn0_95": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "partition": "internal_check",
+    "selection": "nnp_reference_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7816994648332479,
+      0.7945816631096579
+    ],
+    "signal_retention_95": [
+      0.774990123028931,
+      0.8007326100073157
+    ],
+    "background_retention_68": [
+      0.47254246773705055,
+      0.5225183794765658
+    ],
+    "background_retention_95": [
+      0.4499944529072559,
+      0.5484707534313839
+    ],
+    "background_reduction_vs_nn0_68": [
+      -0.0959531902375427,
+      -0.021231724488235758
+    ],
+    "background_reduction_vs_nn0_95": [
+      -0.1362841983279834,
+      0.01098763128274107
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.01164938512090214,
+      -0.0018249667962608282
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.015916515107600594,
+      0.002981932950117306
+    ],
+    "purity_gain_vs_nn0_68": [
+      0.9034333069515471,
+      0.9722259109826371
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.8717832811289873,
+      1.0041739183782883
+    ]
+  },
+  {
+    "partition": "internal_check",
+    "selection": "single_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7916118469563723,
+      0.8039102857079031
+    ],
+    "signal_retention_95": [
+      0.7853786172983777,
+      0.8096976479021422
+    ],
+    "background_retention_68": [
+      0.44359292041677734,
+      0.49280187829658767
+    ],
+    "background_retention_95": [
+      0.4193717594775013,
+      0.5183171327394865
+    ],
+    "background_reduction_vs_nn0_68": [
+      -0.02919562892246264,
+      0.03667757365804046
+    ],
+    "background_reduction_vs_nn0_95": [
+      -0.06556633816471738,
+      0.06504072609441564
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.00135065477876788,
+      0.007178879340317314
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.0058538555787930125,
+      0.011219320860665499
+    ],
+    "purity_gain_vs_nn0_68": [
+      0.9753291793974342,
+      1.0425342590676208
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.9411607030098306,
+      1.07404524542951
+    ]
+  },
+  {
+    "partition": "internal_check",
+    "selection": "pair_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7971759532052464,
+      0.8093610859648708
+    ],
+    "signal_retention_95": [
+      0.7910486555928885,
+      0.8151870528222295
+    ],
+    "background_retention_68": [
+      0.418030288866088,
+      0.4641789511382659
+    ],
+    "background_retention_95": [
+      0.396543074175643,
+      0.4899341790186177
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.0020958427229019303,
+      0.11753685022377709
+    ],
+    "background_reduction_vs_nn0_95": [
+      -0.05404374606732292,
+      0.17287444690574064
+    ],
+    "signal_difference_vs_nn0_68": [
+      0.0007516401409741428,
+      0.0159044647433343
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.006915631204520202,
+      0.02355777035447685
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.0128819896759054,
+      1.1468718735221808
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.9594216893142486,
+      1.2265482008148754
+    ]
+  },
+  {
+    "partition": "internal_check",
+    "selection": "primary_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7971759532052464,
+      0.8093610859648708
+    ],
+    "signal_retention_95": [
+      0.7910486555928885,
+      0.8151870528222295
+    ],
+    "background_retention_68": [
+      0.418030288866088,
+      0.4641789511382659
+    ],
+    "background_retention_95": [
+      0.396543074175643,
+      0.4899341790186177
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.0020958427229019303,
+      0.11753685022377709
+    ],
+    "background_reduction_vs_nn0_95": [
+      -0.05404374606732292,
+      0.17287444690574064
+    ],
+    "signal_difference_vs_nn0_68": [
+      0.0007516401409741428,
+      0.0159044647433343
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.006915631204520202,
+      0.02355777035447685
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.0128819896759054,
+      1.1468718735221808
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.9594216893142486,
+      1.2265482008148754
+    ]
+  },
+  {
+    "partition": "internal_check",
+    "selection": "energy_alternative_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7902540214829071,
+      0.8025351545115967
+    ],
+    "signal_retention_95": [
+      0.7839702204379533,
+      0.808693208779322
+    ],
+    "background_retention_68": [
+      0.4255736558113503,
+      0.47484489822460524
+    ],
+    "background_retention_95": [
+      0.4059219573221944,
+      0.4959073509467369
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.004950602527611922,
+      0.07831264552176027
+    ],
+    "background_reduction_vs_nn0_95": [
+      -0.036653953272761386,
+      0.11120993345819284
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.0026609835600133556,
+      0.006305064838298972
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.006882780325608,
+      0.01025650562034987
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.0063771488900792,
+      1.087661110116871
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.9658757806155163,
+      1.1281305178708543
+    ]
+  },
+  {
+    "partition": "internal_check",
+    "selection": "fixed_mass_alternative_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7846460214427594,
+      0.7972655509587037
+    ],
+    "signal_retention_95": [
+      0.7789953992892956,
+      0.8031814809533643
+    ],
+    "background_retention_68": [
+      0.4243689498139266,
+      0.47082025302751435
+    ],
+    "background_retention_95": [
+      0.40347902482281583,
+      0.4971755537674988
+    ],
+    "background_reduction_vs_nn0_68": [
+      -0.0028330876649096844,
+      0.09639601972389528
+    ],
+    "background_reduction_vs_nn0_95": [
+      -0.06313248750343398,
+      0.14398732027242306
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.010153599345753559,
+      0.00198782779986288
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.015394753321733375,
+      0.007740447411254137
+    ],
+    "purity_gain_vs_nn0_68": [
+      0.9913913362538976,
+      1.1009809467723641
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.9359362329861708,
+      1.1625853035502351
+    ]
+  },
+  {
+    "partition": "internal_check",
+    "selection": "physical_only_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.8265371227622207,
+      0.8379115678820118
+    ],
+    "signal_retention_95": [
+      0.8204925498804556,
+      0.8432937529071284
+    ],
+    "background_retention_68": [
+      0.46213570577224145,
+      0.5094758347721071
+    ],
+    "background_retention_95": [
+      0.438951128598038,
+      0.5323134662866053
+    ],
+    "background_reduction_vs_nn0_68": [
+      -0.09831034754124482,
+      0.029562479184374327
+    ],
+    "background_reduction_vs_nn0_95": [
+      -0.16715926652385207,
+      0.08795767435698826
+    ],
+    "signal_difference_vs_nn0_68": [
+      0.029159648359381028,
+      0.04590358703373083
+    ],
+    "signal_difference_vs_nn0_95": [
+      0.020462698406531907,
+      0.053280625712215854
+    ],
+    "purity_gain_vs_nn0_68": [
+      0.950055424837672,
+      1.0786900621513
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.898783058261974,
+      1.1500811075401287
+    ]
+  },
+  {
+    "partition": "all_validation",
+    "selection": "paper",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      1.0,
+      1.0
+    ],
+    "signal_retention_95": [
+      1.0,
+      1.0
+    ],
+    "background_retention_68": [
+      1.0,
+      1.0
+    ],
+    "background_retention_95": [
+      1.0,
+      1.0
+    ],
+    "background_reduction_vs_nn0_68": [
+      -1.0439473103040435,
+      -0.905908420877316
+    ],
+    "background_reduction_vs_nn0_95": [
+      -1.1259082732358607,
+      -0.8470904255954098
+    ],
+    "signal_difference_vs_nn0_68": [
+      0.19787281753812747,
+      0.206788889894688
+    ],
+    "signal_difference_vs_nn0_95": [
+      0.1933868423101586,
+      0.211292823614333
+    ],
+    "purity_gain_vs_nn0_68": [
+      0.6134649623882462,
+      0.6578858417555011
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.5884615263818935,
+      0.6786808761339509
+    ]
+  },
+  {
+    "partition": "all_validation",
+    "selection": "nn0_reference_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.793211110105312,
+      0.8021271824618725
+    ],
+    "signal_retention_95": [
+      0.788707176385667,
+      0.8066131576898414
+    ],
+    "background_retention_68": [
+      0.48924940478408946,
+      0.5246841816478717
+    ],
+    "background_retention_95": [
+      0.470387358039232,
+      0.5413920877210147
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.0,
+      0.0
+    ],
+    "background_reduction_vs_nn0_95": [
+      0.0,
+      0.0
+    ],
+    "signal_difference_vs_nn0_68": [
+      0.0,
+      0.0
+    ],
+    "signal_difference_vs_nn0_95": [
+      0.0,
+      0.0
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.0,
+      1.0
+    ],
+    "purity_gain_vs_nn0_95": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "partition": "all_validation",
+    "selection": "nnp_reference_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7897244378914549,
+      0.798611028974066
+    ],
+    "signal_retention_95": [
+      0.7847143276723,
+      0.8025420467456296
+    ],
+    "background_retention_68": [
+      0.49296550826424235,
+      0.5270810519636084
+    ],
+    "background_retention_95": [
+      0.47474396855659184,
+      0.5432905088932174
+    ],
+    "background_reduction_vs_nn0_68": [
+      -0.03408908215659496,
+      0.02020141381500751
+    ],
+    "background_reduction_vs_nn0_95": [
+      -0.06170737750476016,
+      0.04525510920334021
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.00711543828722728,
+      -0.0002154874163213582
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.010577490323651717,
+      0.0031340209837195966
+    ],
+    "purity_gain_vs_nn0_68": [
+      0.9630519017244258,
+      1.016233102060113
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.93728683234204,
+      1.044377566734336
+    ]
+  },
+  {
+    "partition": "all_validation",
+    "selection": "single_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7945536601287927,
+      0.8032864828244533
+    ],
+    "signal_retention_95": [
+      0.7899365749703765,
+      0.8078564557730966
+    ],
+    "background_retention_68": [
+      0.44234431085842585,
+      0.4775046006913179
+    ],
+    "background_retention_95": [
+      0.4248410927083283,
+      0.49134619050351386
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.06934494402159792,
+      0.11626604291036692
+    ],
+    "background_reduction_vs_nn0_95": [
+      0.04493557101178764,
+      0.13991061169647442
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.0018218754147547279,
+      0.0043337939012070385
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.0045990164719418615,
+      0.007334934685441586
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.076163760309479,
+      1.133681487925388
+    ],
+    "purity_gain_vs_nn0_95": [
+      1.0482989781539245,
+      1.1646352196935899
+    ]
+  },
+  {
+    "partition": "all_validation",
+    "selection": "pair_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7971226516106655,
+      0.805927271310404
+    ],
+    "signal_retention_95": [
+      0.7922549504860269,
+      0.8098863249458886
+    ],
+    "background_retention_68": [
+      0.4147891881330217,
+      0.44988719685039835
+    ],
+    "background_retention_95": [
+      0.3961969119962799,
+      0.46793095544506225
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.10692515464858801,
+      0.18546676036292742
+    ],
+    "background_reduction_vs_nn0_95": [
+      0.06645011584077952,
+      0.22079401859297887
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.0018276391310174897,
+      0.009388789842671313
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.0072720507640180515,
+      0.014982840710583716
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.1259109844589088,
+      1.2340887348549658
+    ],
+    "purity_gain_vs_nn0_95": [
+      1.0767882086988967,
+      1.289218474296447
+    ]
+  },
+  {
+    "partition": "all_validation",
+    "selection": "primary_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7971226516106655,
+      0.805927271310404
+    ],
+    "signal_retention_95": [
+      0.7922549504860269,
+      0.8098863249458886
+    ],
+    "background_retention_68": [
+      0.4147891881330217,
+      0.44988719685039835
+    ],
+    "background_retention_95": [
+      0.3961969119962799,
+      0.46793095544506225
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.10692515464858801,
+      0.18546676036292742
+    ],
+    "background_reduction_vs_nn0_95": [
+      0.06645011584077952,
+      0.22079401859297887
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.0018276391310174897,
+      0.009388789842671313
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.0072720507640180515,
+      0.014982840710583716
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.1259109844589088,
+      1.2340887348549658
+    ],
+    "purity_gain_vs_nn0_95": [
+      1.0767882086988967,
+      1.289218474296447
+    ]
+  },
+  {
+    "partition": "all_validation",
+    "selection": "energy_alternative_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7940412475104552,
+      0.8024313837842689
+    ],
+    "signal_retention_95": [
+      0.7893633836221612,
+      0.8068112006108429
+    ],
+    "background_retention_68": [
+      0.4562959228768886,
+      0.4917597810619446
+    ],
+    "background_retention_95": [
+      0.438960038308957,
+      0.506898015498737
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.0409350307784734,
+      0.08933996531451632
+    ],
+    "background_reduction_vs_nn0_95": [
+      0.019223763880741863,
+      0.11429882855573874
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.002243065105359179,
+      0.003589899582483392
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.00513342878159015,
+      0.006463479050978595
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.04306129773546,
+      1.0989739370539227
+    ],
+    "purity_gain_vs_nn0_95": [
+      1.0191742170139169,
+      1.129715277080366
+    ]
+  },
+  {
+    "partition": "all_validation",
+    "selection": "fixed_mass_alternative_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.7910937923772556,
+      0.8000181386479177
+    ],
+    "signal_retention_95": [
+      0.7864291517456415,
+      0.8042275578561012
+    ],
+    "background_retention_68": [
+      0.4439317071448811,
+      0.4777358100578078
+    ],
+    "background_retention_95": [
+      0.42604959264813247,
+      0.49585029458345065
+    ],
+    "background_reduction_vs_nn0_68": [
+      0.05879478054078649,
+      0.12470760378491096
+    ],
+    "background_reduction_vs_nn0_95": [
+      0.022658527877909798,
+      0.15524435343156825
+    ],
+    "signal_difference_vs_nn0_68": [
+      -0.006579116277272133,
+      0.002209752700039115
+    ],
+    "signal_difference_vs_nn0_95": [
+      -0.010732784335087594,
+      0.006531351963238708
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.0592270299657438,
+      1.1394348173876128
+    ],
+    "purity_gain_vs_nn0_95": [
+      1.0190547834274388,
+      1.1793837420824211
+    ]
+  },
+  {
+    "partition": "all_validation",
+    "selection": "physical_only_80",
+    "reference": "nn0_reference_80",
+    "bootstrap_replicates": 1500,
+    "signal_retention_68": [
+      0.826320461211389,
+      0.8344979357584316
+    ],
+    "signal_retention_95": [
+      0.8219609508277153,
+      0.8387425492041329
+    ],
+    "background_retention_68": [
+      0.4677513365418528,
+      0.5031311095481846
+    ],
+    "background_retention_95": [
+      0.4486905033832239,
+      0.5195359243177581
+    ],
+    "background_reduction_vs_nn0_68": [
+      -0.0036683567843976968,
+      0.0839277196221197
+    ],
+    "background_reduction_vs_nn0_95": [
+      -0.044834776395894706,
+      0.128198894345084
+    ],
+    "signal_difference_vs_nn0_68": [
+      0.02693634118016458,
+      0.0384237122750183
+    ],
+    "signal_difference_vs_nn0_95": [
+      0.02070392231306747,
+      0.0447428775259506
+    ],
+    "purity_gain_vs_nn0_68": [
+      1.0378439915252098,
+      1.1385393184191004
+    ],
+    "purity_gain_vs_nn0_95": [
+      0.9973940180706633,
+      1.1928756785191068
+    ]
+  }
+]

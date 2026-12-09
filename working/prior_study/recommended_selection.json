@@ -1,0 +1,34 @@
+{
+  "status": "Frozen development candidate; original test and collision checks pending.",
+  "recommended_physical_cut": "mZ2 > 18 GeV after the reproducible kinematic paper selection.",
+  "choice_rationale": "One interpretable physical condition; avoids the explicit mZ1/m4l acceptance edge near 91.1876/0.75 GeV. Nominal gains are not yet confirmed at 95% on the internal check.",
+  "parent_training_signature": "e5e69fc7096626bbda71c473bdc90cd80a330964042ddd7ffb0b0efc30ca7eb6",
+  "parent_prepared_signature": "2b86205c48d7c0501ad67ce04aae32ecd20ad200fd40675f71233fd6ecafece1",
+  "weight_audit_sha256": "017e0f02df7a31e8b62b476c652a0ab51f3cb452e1593a2f0d2859c72ab9e51e",
+  "selections": {
+    "paper": {
+      "conditions_AND": [],
+      "score_column": null,
+      "threshold": null
+    },
+    "reference_nn0": {
+      "conditions_AND": [],
+      "score_column": "score_nn0",
+      "threshold": 0.5026272261738225
+    },
+    "proposed": {
+      "conditions_AND": [
+        {
+          "feature": "mZ2",
+          "operator": ">",
+          "value": 18.0
+        }
+      ],
+      "score_column": "score_nn0",
+      "threshold": 0.38973811119896207
+    }
+  },
+  "efficiency_definition": "Conditional on paper selection and 120<=m4l<130; compare actual achieved signal retention.",
+  "test_policy": "Compare the fixed proposed rule with the fixed paper and NN0 references; do not select alternative rules based on test results.",
+  "validation_export_sha256": "f22bd4578820d5e9211b7a0787db3fcfe6cb1b2af10c329771563489fb2ddb4b"
+}

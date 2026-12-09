@@ -1,0 +1,81 @@
+sample,year,process,sample_type,cut,n_events,fraction_of_input
+dy1050_2011,2011,dy,background,input,59,1.0
+dy1050_2011,2011,dy,background,"valid numeric inputs, event IDs and electron/muon IDs",59,1.0
+dy1050_2011,2011,dy,background,finite positive m4l (required to divide by m4l),59,1.0
+dy1050_2011,2011,dy,background,finite normalized four-vectors with total invariant square 1,59,1.0
+dy1050_2011,2011,dy,background,two disjoint same-flavor opposite-charge lepton pairs,29,0.4915254237288136
+dy1050_2012,2012,dy,background,input,42,1.0
+dy1050_2012,2012,dy,background,"valid numeric inputs, event IDs and electron/muon IDs",42,1.0
+dy1050_2012,2012,dy,background,finite positive m4l (required to divide by m4l),42,1.0
+dy1050_2012,2012,dy,background,finite normalized four-vectors with total invariant square 1,42,1.0
+dy1050_2012,2012,dy,background,two disjoint same-flavor opposite-charge lepton pairs,14,0.3333333333333333
+dy50_2011,2011,dy,background,input,507,1.0
+dy50_2011,2011,dy,background,"valid numeric inputs, event IDs and electron/muon IDs",507,1.0
+dy50_2011,2011,dy,background,finite positive m4l (required to divide by m4l),507,1.0
+dy50_2011,2011,dy,background,finite normalized four-vectors with total invariant square 1,507,1.0
+dy50_2011,2011,dy,background,two disjoint same-flavor opposite-charge lepton pairs,342,0.6745562130177515
+dy50_2012,2012,dy,background,input,228,1.0
+dy50_2012,2012,dy,background,"valid numeric inputs, event IDs and electron/muon IDs",228,1.0
+dy50_2012,2012,dy,background,finite positive m4l (required to divide by m4l),228,1.0
+dy50_2012,2012,dy,background,finite normalized four-vectors with total invariant square 1,228,1.0
+dy50_2012,2012,dy,background,two disjoint same-flavor opposite-charge lepton pairs,148,0.6491228070175439
+higgs2011,2011,higgs,signal,input,52248,1.0
+higgs2011,2011,higgs,signal,"valid numeric inputs, event IDs and electron/muon IDs",52248,1.0
+higgs2011,2011,higgs,signal,finite positive m4l (required to divide by m4l),52248,1.0
+higgs2011,2011,higgs,signal,finite normalized four-vectors with total invariant square 1,52248,1.0
+higgs2011,2011,higgs,signal,two disjoint same-flavor opposite-charge lepton pairs,50542,0.9673480324605727
+higgs2012,2012,higgs,signal,input,40530,1.0
+higgs2012,2012,higgs,signal,"valid numeric inputs, event IDs and electron/muon IDs",40530,1.0
+higgs2012,2012,higgs,signal,finite positive m4l (required to divide by m4l),40530,1.0
+higgs2012,2012,higgs,signal,finite normalized four-vectors with total invariant square 1,40530,1.0
+higgs2012,2012,higgs,signal,two disjoint same-flavor opposite-charge lepton pairs,39353,0.9709597828768813
+ttbar2011,2011,ttbar,background,input,637,1.0
+ttbar2011,2011,ttbar,background,"valid numeric inputs, event IDs and electron/muon IDs",637,1.0
+ttbar2011,2011,ttbar,background,finite positive m4l (required to divide by m4l),637,1.0
+ttbar2011,2011,ttbar,background,finite normalized four-vectors with total invariant square 1,637,1.0
+ttbar2011,2011,ttbar,background,two disjoint same-flavor opposite-charge lepton pairs,171,0.2684458398744113
+ttbar2012,2012,ttbar,background,input,24,1.0
+ttbar2012,2012,ttbar,background,"valid numeric inputs, event IDs and electron/muon IDs",24,1.0
+ttbar2012,2012,ttbar,background,finite positive m4l (required to divide by m4l),24,1.0
+ttbar2012,2012,ttbar,background,finite normalized four-vectors with total invariant square 1,24,1.0
+ttbar2012,2012,ttbar,background,two disjoint same-flavor opposite-charge lepton pairs,5,0.20833333333333334
+zzto2mu2e2011,2011,zz,background,input,155454,1.0
+zzto2mu2e2011,2011,zz,background,"valid numeric inputs, event IDs and electron/muon IDs",155454,1.0
+zzto2mu2e2011,2011,zz,background,finite positive m4l (required to divide by m4l),155454,1.0
+zzto2mu2e2011,2011,zz,background,finite normalized four-vectors with total invariant square 1,155454,1.0
+zzto2mu2e2011,2011,zz,background,two disjoint same-flavor opposite-charge lepton pairs,152367,0.9801420355860898
+zzto2mu2e2012,2012,zz,background,input,124496,1.0
+zzto2mu2e2012,2012,zz,background,"valid numeric inputs, event IDs and electron/muon IDs",124496,1.0
+zzto2mu2e2012,2012,zz,background,finite positive m4l (required to divide by m4l),124496,1.0
+zzto2mu2e2012,2012,zz,background,finite normalized four-vectors with total invariant square 1,124496,1.0
+zzto2mu2e2012,2012,zz,background,two disjoint same-flavor opposite-charge lepton pairs,121906,0.9791961187508033
+zzto4e2011,2011,zz,background,input,144999,1.0
+zzto4e2011,2011,zz,background,"valid numeric inputs, event IDs and electron/muon IDs",144999,1.0
+zzto4e2011,2011,zz,background,finite positive m4l (required to divide by m4l),144999,1.0
+zzto4e2011,2011,zz,background,finite normalized four-vectors with total invariant square 1,144999,1.0
+zzto4e2011,2011,zz,background,two disjoint same-flavor opposite-charge lepton pairs,140811,0.9711170421864979
+zzto4e2012,2012,zz,background,input,107496,1.0
+zzto4e2012,2012,zz,background,"valid numeric inputs, event IDs and electron/muon IDs",107496,1.0
+zzto4e2012,2012,zz,background,finite positive m4l (required to divide by m4l),107496,1.0
+zzto4e2012,2012,zz,background,finite normalized four-vectors with total invariant square 1,107496,1.0
+zzto4e2012,2012,zz,background,two disjoint same-flavor opposite-charge lepton pairs,104065,0.9680825333035648
+zzto4mu2011,2011,zz,background,input,209504,1.0
+zzto4mu2011,2011,zz,background,"valid numeric inputs, event IDs and electron/muon IDs",209504,1.0
+zzto4mu2011,2011,zz,background,finite positive m4l (required to divide by m4l),209504,1.0
+zzto4mu2011,2011,zz,background,finite normalized four-vectors with total invariant square 1,209504,1.0
+zzto4mu2011,2011,zz,background,two disjoint same-flavor opposite-charge lepton pairs,207439,0.9901433862837941
+zzto4mu2012,2012,zz,background,input,183843,1.0
+zzto4mu2012,2012,zz,background,"valid numeric inputs, event IDs and electron/muon IDs",183843,1.0
+zzto4mu2012,2012,zz,background,finite positive m4l (required to divide by m4l),183843,1.0
+zzto4mu2012,2012,zz,background,finite normalized four-vectors with total invariant square 1,183843,1.0
+zzto4mu2012,2012,zz,background,two disjoint same-flavor opposite-charge lepton pairs,182153,0.9908073736829796
+clean_data_2011,2011,data,data,input,750,1.0
+clean_data_2011,2011,data,data,"valid numeric inputs, event IDs and electron/muon IDs",750,1.0
+clean_data_2011,2011,data,data,finite positive m4l (required to divide by m4l),750,1.0
+clean_data_2011,2011,data,data,finite normalized four-vectors with total invariant square 1,750,1.0
+clean_data_2011,2011,data,data,two disjoint same-flavor opposite-charge lepton pairs,491,0.6546666666666666
+clean_data_2012,2012,data,data,input,1974,1.0
+clean_data_2012,2012,data,data,"valid numeric inputs, event IDs and electron/muon IDs",1974,1.0
+clean_data_2012,2012,data,data,finite positive m4l (required to divide by m4l),1974,1.0
+clean_data_2012,2012,data,data,finite normalized four-vectors with total invariant square 1,1974,1.0
+clean_data_2012,2012,data,data,two disjoint same-flavor opposite-charge lepton pairs,1479,0.7492401215805471

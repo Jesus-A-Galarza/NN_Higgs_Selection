@@ -1,0 +1,28 @@
+{
+  "test_entries": 199869,
+  "collision_entries": 1970,
+  "frozen_rule_sha256": "e448008eb17a6fcf87c60da661cc381fcec22fdbb00cb7c48ec343c988807094",
+  "background_reduction_vs_reference": 0.0307343166811046,
+  "signal_difference_vs_reference": -0.003502755937321189,
+  "test_intervals": {
+    "background_reduction_vs_reference_68": [
+      0.0007427241482164201,
+      0.0569467352719532
+    ],
+    "background_reduction_vs_reference_95": [
+      -0.02835861125619636,
+      0.08660529506879355
+    ],
+    "signal_difference_vs_reference_95": [
+      -0.012218006654708779,
+      0.0048216217004716615
+    ],
+    "bootstrap_replicates": 2000,
+    "thresholds_retuned_on_test": false,
+    "note": "Finite-MC grouped statistical intervals only; not full detector/model uncertainty."
+  },
+  "S_over_B_gain_vs_paper": 1.5282084292350913,
+  "additional_S_over_B_gain_vs_reference": 1.0271342002043462,
+  "cuts_or_models_changed": false,
+  "mass_or_threshold_scan_performed": false
+}

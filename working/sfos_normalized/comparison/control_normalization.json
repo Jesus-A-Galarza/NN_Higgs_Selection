@@ -1,0 +1,44 @@
+{
+  "nn0": {
+    "fixed_scale": 11.907951827281613,
+    "baseline_data_entries": 950.0,
+    "baseline_background_mc_sumw": 79.77862303939713,
+    "scale_policy": "Same data/MC baseline factor for every threshold and preselection. No normalization-factor uncertainty included in plot bands.",
+    "weighting_review": {
+      "method": "nn0",
+      "status": "ok",
+      "baseline_data_entries": 950.0,
+      "validation_background_weight_sum": 79.77862303939713,
+      "fixed_scale": 11.907951827281613,
+      "note": "Weights are L*sigma/Ngenerated. The common scale is fitted in the baseline CR; weighted validation sums are not full-data luminosity yields."
+    }
+  },
+  "pt_nn0": {
+    "fixed_scale": 11.907951827281613,
+    "baseline_data_entries": 950.0,
+    "baseline_background_mc_sumw": 79.77862303939713,
+    "scale_policy": "Same data/MC baseline factor for every threshold and preselection. No normalization-factor uncertainty included in plot bands.",
+    "weighting_review": {
+      "method": "pt_nn0",
+      "status": "ok",
+      "baseline_data_entries": 950.0,
+      "validation_background_weight_sum": 79.77862303939713,
+      "fixed_scale": 11.907951827281613,
+      "note": "Weights are L*sigma/Ngenerated. The common scale is fitted in the baseline CR; weighted validation sums are not full-data luminosity yields."
+    }
+  },
+  "pt_nnp": {
+    "fixed_scale": 11.907951827281613,
+    "baseline_data_entries": 950.0,
+    "baseline_background_mc_sumw": 79.77862303939713,
+    "scale_policy": "Same data/MC baseline factor for every threshold and preselection. No normalization-factor uncertainty included in plot bands.",
+    "weighting_review": {
+      "method": "pt_nnp",
+      "status": "ok",
+      "baseline_data_entries": 950.0,
+      "validation_background_weight_sum": 79.77862303939713,
+      "fixed_scale": 11.907951827281613,
+      "note": "Weights are L*sigma/Ngenerated. The common scale is fitted in the baseline CR; weighted validation sums are not full-data luminosity yields."
+    }
+  }
+}

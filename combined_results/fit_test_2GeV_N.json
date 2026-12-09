@@ -1,0 +1,201 @@
+{
+  "selection": "N",
+  "template_fold": "test",
+  "bin_width_GeV": 2.0,
+  "fit_range_GeV": [
+    80,
+    250
+  ],
+  "n_observed": 101,
+  "mc_entries_in_guard_range": 40629,
+  "best": {
+    "q": 269.81069745960014,
+    "shape": [
+      -1.3353377511326103,
+      1.1204523092702399,
+      -1.5006947082134257
+    ],
+    "x": [
+      0.990970152075465,
+      1.1540645787432515,
+      -0.14702404344253503,
+      0.082303482797397,
+      -0.18010669608510674
+    ],
+    "inner_converged": true,
+    "outer_converged": true,
+    "outer_message": "Optimization terminated successfully.",
+    "evaluations": 3305
+  },
+  "independent_starts": [
+    {
+      "q": 269.81069745960014,
+      "shape": [
+        -1.3353377511326103,
+        1.1204523092702399,
+        -1.5006947082134257
+      ],
+      "x": [
+        0.990970152075465,
+        1.1540645787432515,
+        -0.14702404344253503,
+        0.082303482797397,
+        -0.18010669608510674
+      ],
+      "inner_converged": true,
+      "outer_converged": true,
+      "outer_message": "Optimization terminated successfully.",
+      "evaluations": 3305
+    },
+    {
+      "q": 269.91126393283923,
+      "shape": [
+        -1.3348519326437165,
+        1.1248401319210455,
+        -1.5020067860480728
+      ],
+      "x": [
+        0.9890248596542478,
+        1.1543027752605557,
+        -0.1467775891502361,
+        0.0822058180566852,
+        -0.18014878369674492
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 6730
+    }
+  ],
+  "background_only": {
+    "q": 281.29294210349224,
+    "shape": [
+      0.0,
+      0.32509478182844065,
+      -0.5762573334295018
+    ],
+    "x": [
+      0.0,
+      1.2510141494800477,
+      -0.15545432393145756,
+      0.08491205970213,
+      -0.19506979685517903
+    ],
+    "inner_converged": true,
+    "outer_converged": true,
+    "outer_message": "Optimization terminated successfully.",
+    "evaluations": 8367
+  },
+  "background_only_starts": [
+    {
+      "q": 281.29294210349224,
+      "shape": [
+        0.0,
+        0.32509478182844065,
+        -0.5762573334295018
+      ],
+      "x": [
+        0.0,
+        1.2510141494800477,
+        -0.15545432393145756,
+        0.08491205970213,
+        -0.19506979685517903
+      ],
+      "inner_converged": true,
+      "outer_converged": true,
+      "outer_message": "Optimization terminated successfully.",
+      "evaluations": 8367
+    },
+    {
+      "q": 281.4333640855811,
+      "shape": [
+        0.0,
+        0.7171563091572173,
+        -0.8547115607934463
+      ],
+      "x": [
+        0.0,
+        1.250926849475449,
+        -0.15279671355335936,
+        0.083788967203944,
+        -0.19510886122072746
+      ],
+      "inner_converged": true,
+      "outer_converged": true,
+      "outer_message": "Optimization terminated successfully.",
+      "evaluations": 9602
+    }
+  ],
+  "q0_maximum_mass_search": 11.482244643892102,
+  "sqrt_q0_descriptive": 3.3885460958783047,
+  "Asimov_background_only": {
+    "q": 12.87590215642992,
+    "shape": [
+      0.0,
+      0.0018618565549339827,
+      -0.0008596077876317221
+    ],
+    "x": [
+      0.0,
+      1.0975628879613737,
+      -0.002794131978412467,
+      0.000369175975354912,
+      -0.014771635940981959
+    ],
+    "inner_converged": true,
+    "outer_converged": true,
+    "outer_message": "Optimization terminated successfully.",
+    "evaluations": 1081
+  },
+  "Asimov_null_starts": [
+    {
+      "q": 12.87590215642992,
+      "shape": [
+        0.0,
+        0.0018618565549339827,
+        -0.0008596077876317221
+      ],
+      "x": [
+        0.0,
+        1.0975628879613737,
+        -0.002794131978412467,
+        0.000369175975354912,
+        -0.014771635940981959
+      ],
+      "inner_converged": true,
+      "outer_converged": true,
+      "outer_message": "Optimization terminated successfully.",
+      "evaluations": 1081
+    },
+    {
+      "q": 12.875902181574856,
+      "shape": [
+        0.0,
+        0.0018696228964425465,
+        -0.0008573742135513651
+      ],
+      "x": [
+        0.0,
+        1.0975628879613737,
+        -0.002794131978412467,
+        0.000369175975354912,
+        -0.014771635940981959
+      ],
+      "inner_converged": true,
+      "outer_converged": true,
+      "outer_message": "Optimization terminated successfully.",
+      "evaluations": 2102
+    }
+  ],
+  "Asimov_q0_fixed_mass": 12.87590215642992,
+  "Asimov_Z_fixed_mass": 3.588300733833484,
+  "fitted_process_yields": {
+    "higgs": 7.789612803347644,
+    "zz": 92.18200988383686,
+    "dy": 0.8680936452343458,
+    "ttbar": 0.1602796869714946
+  },
+  "scope": "Five Gaussian constraints and fixed selected MC membership. No finite-MC or added resolution nuisance. sqrt(q0) after a mass search is descriptive and has no global p-value calibration.",
+  "elapsed_seconds": 33.28730082511902,
+  "histogram_evaluations": 11126
+}

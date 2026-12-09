@@ -1,0 +1,6 @@
+selection,signal_retention_relative_to_paper,background_retention_relative_to_paper,signal_retention_relative_to_SFOS,background_retention_relative_to_SFOS,S_over_B_gain_vs_paper,additional_background_reduction_vs_nn0,scope
+paper,1,1,0.83879413059534835,0.20451811114750382,1,-0.9744474224169466,"All validation, includes search; 120<=m4l<130 GeV; fixed models and cuts."
+nn0_reference_80,0.79751980806379397,0.50647081742793998,0.66895493403743911,0.10358245493169455,1.5746609293580158,0,"All validation, includes search; 120<=m4l<130 GeV; fixed models and cuts."
+fixed_mass_alternative_80,0.79539712451205202,0.46012044608838021,0.66717443953312672,0.094102964534342387,1.7286715495343836,0.0915163712194621,"All validation, includes search; 120<=m4l<130 GeV; fixed models and cuts."
+energy_alternative_80,0.79831863225311939,0.47394497096758631,0.6696249830788229,0.096930330250149285,1.6844120755692487,0.064220573705574657,"All validation, includes search; 120<=m4l<130 GeV; fixed models and cuts."
+primary_80,0.80145149730857856,0.43256570076378731,0.67225281189928932,0.08846752006740613,1.852785590474336,0.14592176710095994,"All validation, includes search; 120<=m4l<130 GeV; fixed models and cuts."

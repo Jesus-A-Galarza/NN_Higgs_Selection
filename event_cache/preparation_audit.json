@@ -1,0 +1,838 @@
+{
+  "MC": [
+    {
+      "sample": "dy1050_2011",
+      "raw": 59,
+      "retained": 29,
+      "flow": [
+        {
+          "sample": "dy1050_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 59,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy1050_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 59,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy1050_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 59,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy1050_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 59,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy1050_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 29,
+          "fraction_of_input": 0.4915254237288136
+        }
+      ]
+    },
+    {
+      "sample": "dy1050_2012",
+      "raw": 42,
+      "retained": 14,
+      "flow": [
+        {
+          "sample": "dy1050_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 42,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy1050_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 42,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy1050_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 42,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy1050_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 42,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy1050_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 14,
+          "fraction_of_input": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "sample": "dy50_2011",
+      "raw": 507,
+      "retained": 342,
+      "flow": [
+        {
+          "sample": "dy50_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 507,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy50_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 507,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy50_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 507,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy50_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 507,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy50_2011",
+          "year": 2011,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 342,
+          "fraction_of_input": 0.6745562130177515
+        }
+      ]
+    },
+    {
+      "sample": "dy50_2012",
+      "raw": 228,
+      "retained": 148,
+      "flow": [
+        {
+          "sample": "dy50_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 228,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy50_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 228,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy50_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 228,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy50_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 228,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "dy50_2012",
+          "year": 2012,
+          "process": "dy",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 148,
+          "fraction_of_input": 0.6491228070175439
+        }
+      ]
+    },
+    {
+      "sample": "higgs2011",
+      "raw": 52248,
+      "retained": 50542,
+      "flow": [
+        {
+          "sample": "higgs2011",
+          "year": 2011,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "input",
+          "n_events": 52248,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "higgs2011",
+          "year": 2011,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 52248,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "higgs2011",
+          "year": 2011,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 52248,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "higgs2011",
+          "year": 2011,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 52248,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "higgs2011",
+          "year": 2011,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 50542,
+          "fraction_of_input": 0.9673480324605727
+        }
+      ]
+    },
+    {
+      "sample": "higgs2012",
+      "raw": 40530,
+      "retained": 39353,
+      "flow": [
+        {
+          "sample": "higgs2012",
+          "year": 2012,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "input",
+          "n_events": 40530,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "higgs2012",
+          "year": 2012,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 40530,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "higgs2012",
+          "year": 2012,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 40530,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "higgs2012",
+          "year": 2012,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 40530,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "higgs2012",
+          "year": 2012,
+          "process": "higgs",
+          "sample_type": "signal",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 39353,
+          "fraction_of_input": 0.9709597828768813
+        }
+      ]
+    },
+    {
+      "sample": "ttbar2011",
+      "raw": 637,
+      "retained": 171,
+      "flow": [
+        {
+          "sample": "ttbar2011",
+          "year": 2011,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 637,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "ttbar2011",
+          "year": 2011,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 637,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "ttbar2011",
+          "year": 2011,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 637,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "ttbar2011",
+          "year": 2011,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 637,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "ttbar2011",
+          "year": 2011,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 171,
+          "fraction_of_input": 0.2684458398744113
+        }
+      ]
+    },
+    {
+      "sample": "ttbar2012",
+      "raw": 24,
+      "retained": 5,
+      "flow": [
+        {
+          "sample": "ttbar2012",
+          "year": 2012,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 24,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "ttbar2012",
+          "year": 2012,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 24,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "ttbar2012",
+          "year": 2012,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 24,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "ttbar2012",
+          "year": 2012,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 24,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "ttbar2012",
+          "year": 2012,
+          "process": "ttbar",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 5,
+          "fraction_of_input": 0.20833333333333334
+        }
+      ]
+    },
+    {
+      "sample": "zzto2mu2e2011",
+      "raw": 155454,
+      "retained": 152367,
+      "flow": [
+        {
+          "sample": "zzto2mu2e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 155454,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto2mu2e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 155454,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto2mu2e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 155454,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto2mu2e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 155454,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto2mu2e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 152367,
+          "fraction_of_input": 0.9801420355860898
+        }
+      ]
+    },
+    {
+      "sample": "zzto2mu2e2012",
+      "raw": 124496,
+      "retained": 121906,
+      "flow": [
+        {
+          "sample": "zzto2mu2e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 124496,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto2mu2e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 124496,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto2mu2e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 124496,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto2mu2e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 124496,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto2mu2e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 121906,
+          "fraction_of_input": 0.9791961187508033
+        }
+      ]
+    },
+    {
+      "sample": "zzto4e2011",
+      "raw": 144999,
+      "retained": 140811,
+      "flow": [
+        {
+          "sample": "zzto4e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 144999,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 144999,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 144999,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 144999,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4e2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 140811,
+          "fraction_of_input": 0.9711170421864979
+        }
+      ]
+    },
+    {
+      "sample": "zzto4e2012",
+      "raw": 107496,
+      "retained": 104065,
+      "flow": [
+        {
+          "sample": "zzto4e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 107496,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 107496,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 107496,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 107496,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4e2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 104065,
+          "fraction_of_input": 0.9680825333035648
+        }
+      ]
+    },
+    {
+      "sample": "zzto4mu2011",
+      "raw": 209504,
+      "retained": 207439,
+      "flow": [
+        {
+          "sample": "zzto4mu2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 209504,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4mu2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 209504,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4mu2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 209504,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4mu2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 209504,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4mu2011",
+          "year": 2011,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 207439,
+          "fraction_of_input": 0.9901433862837941
+        }
+      ]
+    },
+    {
+      "sample": "zzto4mu2012",
+      "raw": 183843,
+      "retained": 182153,
+      "flow": [
+        {
+          "sample": "zzto4mu2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "input",
+          "n_events": 183843,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4mu2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 183843,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4mu2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 183843,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4mu2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 183843,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "zzto4mu2012",
+          "year": 2012,
+          "process": "zz",
+          "sample_type": "background",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 182153,
+          "fraction_of_input": 0.9908073736829796
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "sample": "clean_data_2011",
+      "raw": 750,
+      "retained": 491,
+      "flow": [
+        {
+          "sample": "clean_data_2011",
+          "year": 2011,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "input",
+          "n_events": 750,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "clean_data_2011",
+          "year": 2011,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 750,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "clean_data_2011",
+          "year": 2011,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 750,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "clean_data_2011",
+          "year": 2011,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 750,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "clean_data_2011",
+          "year": 2011,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 491,
+          "fraction_of_input": 0.6546666666666666
+        }
+      ]
+    },
+    {
+      "sample": "clean_data_2012",
+      "raw": 1974,
+      "retained": 1479,
+      "flow": [
+        {
+          "sample": "clean_data_2012",
+          "year": 2012,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "input",
+          "n_events": 1974,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "clean_data_2012",
+          "year": 2012,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "valid numeric inputs, event IDs and electron/muon IDs",
+          "n_events": 1974,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "clean_data_2012",
+          "year": 2012,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "finite positive m4l (required to divide by m4l)",
+          "n_events": 1974,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "clean_data_2012",
+          "year": 2012,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "finite normalized four-vectors with total invariant square 1",
+          "n_events": 1974,
+          "fraction_of_input": 1.0
+        },
+        {
+          "sample": "clean_data_2012",
+          "year": 2012,
+          "process": "data",
+          "sample_type": "data",
+          "cut": "two disjoint same-flavor opposite-charge lepton pairs",
+          "n_events": 1479,
+          "fraction_of_input": 0.7492401215805471
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2049 @@
+{
+  "selection": "B",
+  "fold": "test",
+  "width_GeV": 1.0,
+  "best": {
+    "q": 605.7954738750765,
+    "shape": [
+      -1.587994962177286,
+      0.07725492389086153,
+      -0.2894690373825808
+    ],
+    "x": [
+      1.1229719627141392,
+      1.0055583016377585,
+      -1.0819007702380172,
+      0.4680120958851857,
+      -1.0854199121146697
+    ],
+    "inner_converged": true,
+    "outer_converged": false,
+    "outer_message": "Maximum number of iterations has been exceeded.",
+    "evaluations": 3266
+  },
+  "extra_global_start": {
+    "q": 605.7954738750765,
+    "shape": [
+      -1.587994962177286,
+      0.07725492389086153,
+      -0.2894690373825808
+    ],
+    "x": [
+      1.1229719627141392,
+      1.0055583016377585,
+      -1.0819007702380172,
+      0.4680120958851857,
+      -1.0854199121146697
+    ],
+    "inner_converged": true,
+    "outer_converged": true,
+    "outer_message": "Optimization terminated successfully.",
+    "evaluations": 3683
+  },
+  "mass": [
+    {
+      "value": 115.0,
+      "q": 617.5867592017825,
+      "shape": [
+        -10.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.2249099779721449,
+        1.0465841068147694,
+        -1.0837192426223308,
+        0.46883046835751063,
+        -1.135375709278619
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 40852
+    },
+    {
+      "value": 116.0,
+      "q": 617.9490335441068,
+      "shape": [
+        -9.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.17841526340102445,
+        1.0486963798160864,
+        -1.0838182068391604,
+        0.4688747595671627,
+        -1.137934946514749
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 37693
+    },
+    {
+      "value": 117.0,
+      "q": 618.2392359372994,
+      "shape": [
+        -8.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.15302145691798694,
+        1.0498521340757552,
+        -1.08386939067287,
+        0.46889738108338774,
+        -1.1393577194042013
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 34353
+    },
+    {
+      "value": 118.0,
+      "q": 617.8151271278664,
+      "shape": [
+        -7.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.2393324086962983,
+        1.0459155414343522,
+        -1.0836844702836719,
+        0.46881772781320236,
+        -1.134553784083226
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 31253
+    },
+    {
+      "value": 118.25,
+      "q": 617.3393222145924,
+      "shape": [
+        -6.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.3026463988498812,
+        1.0430267401164157,
+        -1.0835647907620771,
+        0.4687595726042077,
+        -1.1310362000450316
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 30044
+    },
+    {
+      "value": 118.5,
+      "q": 616.7283375775698,
+      "shape": [
+        -6.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.3670300332284349,
+        1.0400891045686564,
+        -1.0834173508043605,
+        0.46869466548220284,
+        -1.127461733434864
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 28793
+    },
+    {
+      "value": 118.75,
+      "q": 616.2157568425023,
+      "shape": [
+        -6.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.4182971370226705,
+        1.0377518533703145,
+        -1.083309199117269,
+        0.4686495997782203,
+        -1.1246151379967075
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 27573
+    },
+    {
+      "value": 119.0,
+      "q": 615.5650231568485,
+      "shape": [
+        -6.0,
+        -0.26059333191530754,
+        -0.05926865529983805
+      ],
+      "x": [
+        0.48585724702324473,
+        1.0349317113715375,
+        -1.0889178409310059,
+        0.4706297886605517,
+        -1.1205841334001647
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 26354
+    },
+    {
+      "value": 119.25,
+      "q": 614.9067077446734,
+      "shape": [
+        -5.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.5311440273235039,
+        1.0326044446765617,
+        -1.083098708405805,
+        0.4685481699978572,
+        -1.1183404167358728
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 25100
+    },
+    {
+      "value": 119.5,
+      "q": 614.2803309807975,
+      "shape": [
+        -5.5,
+        -0.2683619276490219,
+        -0.05412751797166505
+      ],
+      "x": [
+        0.5858509775340758,
+        1.030330178693506,
+        -1.0888231429066824,
+        0.4705995609563191,
+        -1.1152487479647726
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 24004
+    },
+    {
+      "value": 119.75,
+      "q": 613.3326772103597,
+      "shape": [
+        -5.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.651005513442686,
+        1.0271300793150522,
+        -1.0828539940307598,
+        0.46843901677341243,
+        -1.1117080683119507
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 22784
+    },
+    {
+      "value": 120.0,
+      "q": 612.2772631016975,
+      "shape": [
+        -5.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.7258892462847233,
+        1.023715218579232,
+        -1.082711356054761,
+        0.4683831116576726,
+        -1.1076037629301982
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 21571
+    },
+    {
+      "value": 120.25,
+      "q": 611.993177743038,
+      "shape": [
+        -4.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.7313998986969246,
+        1.0234584250303775,
+        -1.0826635649693486,
+        0.4683585571411068,
+        -1.1072797834725492
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 20338
+    },
+    {
+      "value": 120.5,
+      "q": 610.9915176499845,
+      "shape": [
+        -4.5,
+        0.09196326686440773,
+        -0.28956828776643895
+      ],
+      "x": [
+        0.8015481107468613,
+        1.0202953951229132,
+        -1.081791634154145,
+        0.468071128600855,
+        -1.1034655333473566
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 18838
+    },
+    {
+      "value": 120.75,
+      "q": 610.2033066364447,
+      "shape": [
+        -4.25,
+        -0.26339106513669575,
+        -0.060235797867189245
+      ],
+      "x": [
+        0.8412091962844581,
+        1.0186594679226442,
+        -1.0881719685486344,
+        0.47031320704411006,
+        -1.101106800673276
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 17562
+    },
+    {
+      "value": 121.0,
+      "q": 609.6868813450053,
+      "shape": [
+        -4.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.8720234896128047,
+        1.017036358490492,
+        -1.082496601791092,
+        0.4681816456509823,
+        -1.0994364296536574
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 16451
+    },
+    {
+      "value": 121.25,
+      "q": 608.7430681826785,
+      "shape": [
+        -3.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9239037412668417,
+        1.0146673225319447,
+        -1.0823318337788301,
+        0.46821177869169583,
+        -1.0965668863629117
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 14982
+    },
+    {
+      "value": 121.5,
+      "q": 608.3722884377299,
+      "shape": [
+        -3.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9419621176704939,
+        1.013843386677199,
+        -1.082297567027388,
+        0.46819806596466756,
+        -1.0955655155299238
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 13874
+    },
+    {
+      "value": 121.75,
+      "q": 608.0343101268346,
+      "shape": [
+        -3.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9618748163563192,
+        1.012936035870077,
+        -1.082259823677854,
+        0.46816395678896977,
+        -1.0944372192894
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 12742
+    },
+    {
+      "value": 122.0,
+      "q": 608.4455637753084,
+      "shape": [
+        -3.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9365806092122452,
+        1.0140894675930985,
+        -1.0823239443363672,
+        0.4681917617380144,
+        -1.0958522670372317
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 11604
+    },
+    {
+      "value": 122.25,
+      "q": 608.6586451063021,
+      "shape": [
+        -2.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9274898400506559,
+        1.0145042910280433,
+        -1.082330127147507,
+        0.46819535328495193,
+        -1.096313425093021
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 10427
+    },
+    {
+      "value": 122.5,
+      "q": 607.9803728333758,
+      "shape": [
+        -2.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9830089004389687,
+        1.011964531456741,
+        -1.0821760021445843,
+        0.4681302177309019,
+        -1.093221914571876
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 9268
+    },
+    {
+      "value": 122.75,
+      "q": 607.7292356463776,
+      "shape": [
+        -2.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0097097438297784,
+        1.0107308060342168,
+        -1.0821463822066135,
+        0.468118959887735,
+        -1.0917165723444435
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 7937
+    },
+    {
+      "value": 123.0,
+      "q": 606.9914099370603,
+      "shape": [
+        -2.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0620564679203095,
+        1.0083408392289717,
+        -1.082025330253296,
+        0.46806500754027835,
+        -1.0888113226717386
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 6781
+    },
+    {
+      "value": 123.25,
+      "q": 606.3989945556025,
+      "shape": [
+        -1.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0995104617981715,
+        1.0066312469346472,
+        -1.0819454930671084,
+        0.4680331031025941,
+        -1.0867268489039408
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 5497
+    },
+    {
+      "value": 123.41200503782271,
+      "q": 605.7954738750765,
+      "shape": [
+        -1.5879949621772909,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.1229719627141392,
+        1.0055583016377585,
+        -1.0819007702380172,
+        0.4680120958851857,
+        -1.0854199121146697
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 4259
+    },
+    {
+      "value": 123.5,
+      "q": 606.2805042856104,
+      "shape": [
+        -1.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0949652575893565,
+        1.0068350154065682,
+        -1.0819486858437415,
+        0.4680347364933178,
+        -1.0869737610513281
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 4793
+    },
+    {
+      "value": 123.75,
+      "q": 606.161651551025,
+      "shape": [
+        -1.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.1062632334356908,
+        1.0063157659391764,
+        -1.0819911351121194,
+        0.46805900624963176,
+        -1.086340086344191
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 6081
+    },
+    {
+      "value": 124.0,
+      "q": 606.2698293276214,
+      "shape": [
+        -1.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.090818266367826,
+        1.0070148823091551,
+        -1.0820281111861592,
+        0.46806252968285833,
+        -1.087190677099773
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 7406
+    },
+    {
+      "value": 124.25,
+      "q": 606.4724014467631,
+      "shape": [
+        -0.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0792571512263056,
+        1.0075418539737002,
+        -1.0820546412474112,
+        0.46807250029570113,
+        -1.087871394774416
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 8634
+    },
+    {
+      "value": 124.5,
+      "q": 606.6042875954302,
+      "shape": [
+        -0.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0639675140598366,
+        1.008238706547025,
+        -1.0820827960136077,
+        0.4680878649528765,
+        -1.088718099091051
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 9848
+    },
+    {
+      "value": 124.75,
+      "q": 606.3678790602795,
+      "shape": [
+        -0.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0499787014995248,
+        1.0088703512692194,
+        -1.0821154642233166,
+        0.46810519933118916,
+        -1.0894858956779092
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 11019
+    },
+    {
+      "value": 125.0,
+      "q": 606.5176830522049,
+      "shape": [
+        0.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0302929407116526,
+        1.0097589970968415,
+        -1.082215707384881,
+        0.46814798878472164,
+        -1.0905947561770588
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 12145
+    },
+    {
+      "value": 125.25,
+      "q": 606.2843333417117,
+      "shape": [
+        0.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0232169510416118,
+        1.010066191754321,
+        -1.0821421137657203,
+        0.4681161599789922,
+        -1.0909467549401421
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 13281
+    },
+    {
+      "value": 125.5,
+      "q": 606.3689861383579,
+      "shape": [
+        0.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0022286049087565,
+        1.0110193985775857,
+        -1.0821888250855993,
+        0.4681382591053344,
+        -1.092102625831181
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 14398
+    },
+    {
+      "value": 125.75,
+      "q": 606.9306091749526,
+      "shape": [
+        0.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9696231147574447,
+        1.0125088038608767,
+        -1.0822555181503792,
+        0.4681698189748906,
+        -1.0939150866723095
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 15877
+    },
+    {
+      "value": 126.0,
+      "q": 607.2528726223092,
+      "shape": [
+        1.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9365406922720413,
+        1.0140175586022877,
+        -1.0823034614934548,
+        0.4682143479613214,
+        -1.0957001500897967
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 16984
+    },
+    {
+      "value": 126.25,
+      "q": 607.6903996993855,
+      "shape": [
+        1.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9108689957048273,
+        1.0151795667440835,
+        -1.0824443376168404,
+        0.46824120328018803,
+        -1.0971299209827154
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 18142
+    },
+    {
+      "value": 126.5,
+      "q": 608.7856433588427,
+      "shape": [
+        1.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.8580985580334551,
+        1.0175917180440903,
+        -1.082544685552319,
+        0.4682854221971044,
+        -1.1000673732403172
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 19480
+    },
+    {
+      "value": 126.75,
+      "q": 609.7317073995426,
+      "shape": [
+        1.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.8203790895709911,
+        1.019315413429501,
+        -1.0826287728377442,
+        0.4683245125834659,
+        -1.1021939858642957
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 20921
+    },
+    {
+      "value": 127.0,
+      "q": 610.633161910844,
+      "shape": [
+        2.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.78624770204914,
+        1.020874390047549,
+        -1.0826993413629054,
+        0.4683549875148529,
+        -1.104091338564611
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 22156
+    },
+    {
+      "value": 127.25,
+      "q": 611.5120374278429,
+      "shape": [
+        2.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.7427955197069646,
+        1.0228602743677342,
+        -1.082790077608197,
+        0.4683952528503052,
+        -1.1065084065267707
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 23366
+    },
+    {
+      "value": 127.5,
+      "q": 611.4571915756131,
+      "shape": [
+        2.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.763584500049012,
+        1.021909894729824,
+        -1.0827782197320375,
+        0.4683962016780762,
+        -1.1054366307059376
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 24528
+    },
+    {
+      "value": 127.75,
+      "q": 611.7478099602515,
+      "shape": [
+        2.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.743618239196521,
+        1.022822069170803,
+        -1.0827796340409837,
+        0.46839087766166493,
+        -1.106462908774571
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 25731
+    },
+    {
+      "value": 128.0,
+      "q": 612.5857671625851,
+      "shape": [
+        3.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.7034403748811835,
+        1.0246583831138145,
+        -1.0828571818422876,
+        0.46842806043787455,
+        -1.1086958454209535
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 26998
+    },
+    {
+      "value": 128.25,
+      "q": 613.3024664152997,
+      "shape": [
+        3.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.6513734409972182,
+        1.0270374059961582,
+        -1.0829576575553257,
+        0.4684711289399979,
+        -1.1115906763976888
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 28223
+    },
+    {
+      "value": 128.5,
+      "q": 614.3329768343175,
+      "shape": [
+        3.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.5775477188473994,
+        1.030409134685675,
+        -1.0831025278482238,
+        0.46854022088178887,
+        -1.1156934832241057
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 29431
+    },
+    {
+      "value": 128.75,
+      "q": 615.2724875793963,
+      "shape": [
+        3.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.5195610531648798,
+        1.0330583603071046,
+        -1.0832043683508488,
+        0.4685840924611902,
+        -1.1189095646399443
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 30586
+    },
+    {
+      "value": 129.0,
+      "q": 615.7702696153001,
+      "shape": [
+        4.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.4837412728673307,
+        1.0346895678355095,
+        -1.0832576056313872,
+        0.4686203822343103,
+        -1.1209057509754343
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 31887
+    },
+    {
+      "value": 129.25,
+      "q": 616.3714453701762,
+      "shape": [
+        4.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.43584366743504394,
+        1.0368818732248724,
+        -1.0833579344960511,
+        0.46865590562400444,
+        -1.1235695533994812
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 32474
+    },
+    {
+      "value": 129.5,
+      "q": 617.2038060790578,
+      "shape": [
+        4.5,
+        -0.26189705146594205,
+        -0.056928357153182826
+      ],
+      "x": [
+        0.3557276490940699,
+        1.040811570007909,
+        -1.0893293318327288,
+        0.4708057887811183,
+        -1.127732022514228
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 33126
+    },
+    {
+      "value": 129.75,
+      "q": 617.5260730414343,
+      "shape": [
+        4.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.3003494275136795,
+        1.0430790157239567,
+        -1.0836306654380985,
+        0.46878189192900144,
+        -1.1310956524166957
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 33715
+    },
+    {
+      "value": 130.0,
+      "q": 617.9344880123363,
+      "shape": [
+        5.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.2388057947062611,
+        1.045892322888855,
+        -1.0837489267462892,
+        0.46883947509305623,
+        -1.1345215346736512
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 35049
+    },
+    {
+      "value": 130.25,
+      "q": 618.3090386393668,
+      "shape": [
+        5.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.15630440762482578,
+        1.0496684318858072,
+        -1.083896282650622,
+        0.4689071071679314,
+        -1.139116937853596
+      ],
+      "inner_converged": true,
+      "outer_converged": true,
+      "outer_message": "Optimization terminated successfully.",
+      "evaluations": 35700
+    },
+    {
+      "value": 130.5,
+      "q": 618.4932193273812,
+      "shape": [
+        5.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.09445627450450332,
+        1.0524995866247222,
+        -1.0840097185929725,
+        0.4689589242873291,
+        -1.1425665619753884
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 36353
+    },
+    {
+      "value": 130.75,
+      "q": 618.5922557092978,
+      "shape": [
+        5.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.016453434299997627,
+        1.0560704649545147,
+        -1.084150334158836,
+        0.4690213676786648,
+        -1.1469087153459365
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 37049
+    },
+    {
+      "value": 131.0,
+      "q": 618.5952734665917,
+      "shape": [
+        6.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.0,
+        1.0568242475983833,
+        -1.0841826986639986,
+        0.4690360674440254,
+        -1.1478313230357962
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 38341
+    },
+    {
+      "value": 131.25,
+      "q": 618.5952734665309,
+      "shape": [
+        6.25,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.0,
+        1.0568237003622785,
+        -1.0841820445622383,
+        0.4690370428658019,
+        -1.1478235773670273
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 39073
+    },
+    {
+      "value": 131.5,
+      "q": 618.5952734665142,
+      "shape": [
+        6.5,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.0,
+        1.056823820470412,
+        -1.0841805557317616,
+        0.469034233935869,
+        -1.1478247004117166
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 39650
+    },
+    {
+      "value": 131.75,
+      "q": 618.5952734665142,
+      "shape": [
+        6.75,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.0,
+        1.0568238188116261,
+        -1.0841805891605003,
+        0.4690341301355284,
+        -1.147824767786696
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 40269
+    },
+    {
+      "value": 132.0,
+      "q": 618.5952734666084,
+      "shape": [
+        7.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.0,
+        1.0568238691526477,
+        -1.0841856600353759,
+        0.4690350398200784,
+        -1.1478174401136743
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 41476
+    },
+    {
+      "value": 133.0,
+      "q": 618.5952734665143,
+      "shape": [
+        8.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.0,
+        1.056823787125068,
+        -1.0841803622630761,
+        0.4690344561392253,
+        -1.1478248980503
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 42215
+    },
+    {
+      "value": 134.0,
+      "q": 618.5952734665142,
+      "shape": [
+        9.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.0,
+        1.0568238145732591,
+        -1.0841804521027532,
+        0.46903434949013867,
+        -1.1478251954477035
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 43038
+    },
+    {
+      "value": 135.0,
+      "q": 618.5952734665149,
+      "shape": [
+        10.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.0,
+        1.0568237731502128,
+        -1.0841803248980906,
+        0.46903494397668843,
+        -1.147824771782353
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 43764
+    }
+  ],
+  "strength": [
+    {
+      "value": 0.0,
+      "q": 618.5952734665151,
+      "shape": [
+        0.0,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.0,
+        1.056823857917647,
+        -1.0841806690751437,
+        0.4690333182106281,
+        -1.1478251401798019
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 64969
+    },
+    {
+      "value": 0.1,
+      "q": 615.2952525439164,
+      "shape": [
+        0.2835283861804383,
+        -0.231248284596006,
+        -0.17410290728913358
+      ],
+      "x": [
+        0.1,
+        1.0422987152238408,
+        -1.0382334791389467,
+        0.509113035721718,
+        -1.134146640985342
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 63364
+    },
+    {
+      "value": 0.2,
+      "q": 612.6591185456795,
+      "shape": [
+        0.4093401139213326,
+        0.07350417302713108,
+        -0.2885479714864134
+      ],
+      "x": [
+        0.2,
+        1.0329981153465329,
+        -1.0085865606716462,
+        0.5263894386101071,
+        -1.1251374234115328
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 61616
+    },
+    {
+      "value": 0.30000000000000004,
+      "q": 610.8020231244047,
+      "shape": [
+        0.520103220197523,
+        -0.260236848037408,
+        -0.05919087665178924
+      ],
+      "x": [
+        0.30000000000000004,
+        1.0273748008018022,
+        -1.007349672152947,
+        0.5334696225155156,
+        -1.1182160645243442
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 59876
+    },
+    {
+      "value": 0.4,
+      "q": 609.5312444550036,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.4,
+        1.0208525968835915,
+        -0.9925965745912234,
+        0.5380666516039477,
+        -1.1115373837965445
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 58037
+    },
+    {
+      "value": 0.5,
+      "q": 608.3977480479688,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.5,
+        1.0168485522207056,
+        -0.9952598115462017,
+        0.5357550413563783,
+        -1.1063753878839917
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 56227
+    },
+    {
+      "value": 0.6000000000000001,
+      "q": 607.525272101155,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.6000000000000001,
+        1.0137238251922946,
+        -1.0024851610577563,
+        0.5300400395193673,
+        -1.1019734121923725
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 54482
+    },
+    {
+      "value": 0.7000000000000001,
+      "q": 606.8675155385171,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.7000000000000001,
+        1.0112597488784372,
+        -1.0130418713385245,
+        0.5216682857492158,
+        -1.0980230861405995
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 52597
+    },
+    {
+      "value": 0.8,
+      "q": 606.3898847293276,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.8,
+        1.0093230092552776,
+        -1.0263646067393735,
+        0.5113083405044384,
+        -1.0945979981076093
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 50746
+    },
+    {
+      "value": 0.9,
+      "q": 606.065750765124,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        0.9,
+        1.0078012715802125,
+        -1.0417581888304461,
+        0.49928368672464774,
+        -1.0914552421638641
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 48912
+    },
+    {
+      "value": 1.0,
+      "q": 605.8741186706985,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.0,
+        1.0066224229544785,
+        -1.0588868264050288,
+        0.4859273081527586,
+        -1.0886019496914785
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 47135
+    },
+    {
+      "value": 1.1,
+      "q": 605.7981057623817,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.1,
+        1.0057290423584218,
+        -1.0774715124128489,
+        0.4714801932233026,
+        -1.086005165252126
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 45413
+    },
+    {
+      "value": 1.1229719627141392,
+      "q": 605.7954738764076,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.1229719627141392,
+        1.005559252677814,
+        -1.0819213234910514,
+        0.4680250924587731,
+        -1.085441860098577
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 44554
+    },
+    {
+      "value": 1.2000000000000002,
+      "q": 605.823909561985,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.2000000000000002,
+        1.0050756536584624,
+        -1.0972655470362418,
+        0.4561031266672313,
+        -1.0836181897956048
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 46281
+    },
+    {
+      "value": 1.3,
+      "q": 605.9400853856579,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.3,
+        1.0046233149626533,
+        -1.118053897194624,
+        0.4399247735135417,
+        -1.0813816328971955
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 48064
+    },
+    {
+      "value": 1.4000000000000001,
+      "q": 606.1370271405364,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.4000000000000001,
+        1.0043534569614405,
+        -1.139699944022209,
+        0.4230781726502272,
+        -1.0792858914972105
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 49875
+    },
+    {
+      "value": 1.5,
+      "q": 606.4065856140713,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.5,
+        1.0042318430849264,
+        -1.1619788260497657,
+        0.40563789124977706,
+        -1.0772668299203032
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 51736
+    },
+    {
+      "value": 1.6,
+      "q": 606.741782378141,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.6,
+        1.0042454032039967,
+        -1.1849389048178114,
+        0.38768145925814823,
+        -1.0753650598013051
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 53449
+    },
+    {
+      "value": 1.7000000000000002,
+      "q": 607.1365914148566,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.7000000000000002,
+        1.004379096693504,
+        -1.2084840485053907,
+        0.36929490745289356,
+        -1.073593233193974
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 55338
+    },
+    {
+      "value": 1.8,
+      "q": 607.5857701866707,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.8,
+        1.0046195352535274,
+        -1.232516381142195,
+        0.3505019375326883,
+        -1.0719156276085617
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 57085
+    },
+    {
+      "value": 1.9000000000000001,
+      "q": 608.0847269982683,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        1.9000000000000001,
+        1.0049538335758472,
+        -1.2569696890757556,
+        0.33136413607781706,
+        -1.070317875622249
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 58904
+    },
+    {
+      "value": 2.0,
+      "q": 608.6294156383753,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.0,
+        1.0053749131774592,
+        -1.2818003641342752,
+        0.31191246000097034,
+        -1.0687891702402625
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 60680
+    },
+    {
+      "value": 2.1,
+      "q": 609.2162507753475,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.1,
+        1.0058727969601955,
+        -1.306960284574531,
+        0.29217926176065295,
+        -1.0673250411278246
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 62482
+    },
+    {
+      "value": 2.2,
+      "q": 609.8420393397136,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.2,
+        1.0064410946303686,
+        -1.332414189857064,
+        0.2721937040272888,
+        -1.0659197412275232
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 64237
+    },
+    {
+      "value": 2.3000000000000003,
+      "q": 610.5039243708201,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.3000000000000003,
+        1.0070734623615973,
+        -1.35812575375093,
+        0.2519797465382346,
+        -1.0645679506309138
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 65823
+    },
+    {
+      "value": 2.4000000000000004,
+      "q": 611.1993386823278,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.4000000000000004,
+        1.0077640441105913,
+        -1.3840651445374543,
+        0.2315550811671523,
+        -1.0632670981255365
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 66983
+    },
+    {
+      "value": 2.5,
+      "q": 611.9259663377319,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.5,
+        1.0085102622562583,
+        -1.410215874585491,
+        0.21094735725458427,
+        -1.0620075440881607
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 67999
+    },
+    {
+      "value": 2.6,
+      "q": 612.6817103983623,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.6,
+        1.0093063932806603,
+        -1.436551287775423,
+        0.19016555253813885,
+        -1.06079373543849
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 68955
+    },
+    {
+      "value": 2.7,
+      "q": 613.4646657416547,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.7,
+        1.0101482596001785,
+        -1.4630465025859067,
+        0.1692300519934291,
+        -1.0596119599319684
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 69800
+    },
+    {
+      "value": 2.8000000000000003,
+      "q": 614.2730960193194,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.8000000000000003,
+        1.0110331430265838,
+        -1.4896806938641773,
+        0.1481404872606883,
+        -1.0584702995395088
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 70743
+    },
+    {
+      "value": 2.9000000000000004,
+      "q": 615.1054140149936,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        2.9000000000000004,
+        1.0119578877215163,
+        -1.516436216711181,
+        0.12691118356166084,
+        -1.057338612935894
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 71874
+    },
+    {
+      "value": 3.0,
+      "q": 615.9601648006264,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        3.0,
+        1.0129217788346452,
+        -1.5433393080546198,
+        0.10559175305888396,
+        -1.056296513904609
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 72885
+    },
+    {
+      "value": 3.1,
+      "q": 616.8360112560754,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        3.1,
+        1.0139193344389474,
+        -1.570320059899126,
+        0.08414191019344883,
+        -1.0552521317850527
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 73797
+    },
+    {
+      "value": 3.2,
+      "q": 617.7317215087032,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        3.2,
+        1.014948838392534,
+        -1.597388048132811,
+        0.06259326378621985,
+        -1.0542317381839608
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 74717
+    },
+    {
+      "value": 3.5,
+      "q": 620.5270758252142,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        3.5,
+        1.0182184971946147,
+        -1.6790261477010886,
+        -0.00260669479741488,
+        -1.0513247829486128
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 75788
+    },
+    {
+      "value": 4.0,
+      "q": 625.4919140210042,
+      "shape": [
+        -1.587994962177286,
+        0.07725492389086153,
+        -0.2894690373825808
+      ],
+      "x": [
+        4.0,
+        1.0241746149394821,
+        -1.816029770110793,
+        -0.11272979074232581,
+        -1.0469010920409314
+      ],
+      "inner_converged": true,
+      "outer_converged": false,
+      "outer_message": "Maximum number of iterations has been exceeded.",
+      "evaluations": 76697
+    }
+  ],
+  "elapsed_histogram_calls": 75342,
+  "scope": "Sampled profiles, direct unsmoothed histograms, five constrained nuisance pulls. Linear interpolation locates endpoints between sampled values."
+}

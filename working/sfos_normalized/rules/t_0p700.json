@@ -1,0 +1,237 @@
+{
+  "threshold": 0.7,
+  "features": [
+    "mZ1_over_m4l",
+    "mZ2_over_m4l",
+    "pt1_over_m4l",
+    "eta_rank1",
+    "pt2_over_m4l",
+    "eta_rank2",
+    "pt3_over_m4l",
+    "eta_rank3",
+    "pt4_over_m4l",
+    "eta_rank4",
+    "dR_rank12",
+    "dR_rank13",
+    "dR_rank14",
+    "dR_rank23",
+    "dR_rank24",
+    "dR_rank34",
+    "is_4e",
+    "is_4mu",
+    "is_2e2mu"
+  ],
+  "validation_metrics": {
+    "threshold": 0.7,
+    "validation_fidelity": 0.858422266584613,
+    "nn_fail_recall": 0.9566452561844266,
+    "nn_pass_recall": 0.32863083813179783,
+    "balanced_fidelity": 0.6426380471581122,
+    "fitted_on": "train",
+    "teacher": "NN0 pass/fail",
+    "nn_eff_higgs": 0.45486400800934423,
+    "tree_eff_higgs": 0.2287112742644196,
+    "nn_eff_background": 0.12690087415470888,
+    "tree_eff_background": 0.07406124580790588
+  },
+  "imputation_medians": {
+    "mZ1_over_m4l": 0.5606499156719673,
+    "mZ2_over_m4l": 0.19194102193346696,
+    "pt1_over_m4l": 0.35310223952829534,
+    "eta_rank1": -0.000924,
+    "pt2_over_m4l": 0.24532916778521452,
+    "eta_rank2": -0.000565009,
+    "pt3_over_m4l": 0.14586906754388657,
+    "eta_rank3": -0.00062407,
+    "pt4_over_m4l": 0.08314553241975534,
+    "eta_rank4": -0.00133793,
+    "dR_rank12": 2.869804653522328,
+    "dR_rank13": 2.498254463108192,
+    "dR_rank14": 2.418534473655974,
+    "dR_rank23": 1.8061934047426926,
+    "dR_rank24": 1.846931405313259,
+    "dR_rank34": 1.7885583947436468,
+    "is_4e": 0.0,
+    "is_4mu": 0.0,
+    "is_2e2mu": 0.0
+  },
+  "rules_OR": [
+    {
+      "class": 0,
+      "meaning": "NN fail",
+      "conditions_AND": [
+        {
+          "feature": "dR_rank13",
+          "operator": "<=",
+          "value": 1.6670663952827454
+        },
+        {
+          "feature": "pt1_over_m4l",
+          "operator": "<=",
+          "value": 0.3488776981830597
+        },
+        {
+          "feature": "mZ1_over_m4l",
+          "operator": "<=",
+          "value": 0.6554794609546661
+        }
+      ],
+      "weighted_entries": 38005.0
+    },
+    {
+      "class": 0,
+      "meaning": "NN fail",
+      "conditions_AND": [
+        {
+          "feature": "dR_rank13",
+          "operator": "<=",
+          "value": 1.6670663952827454
+        },
+        {
+          "feature": "pt1_over_m4l",
+          "operator": "<=",
+          "value": 0.3488776981830597
+        },
+        {
+          "feature": "mZ1_over_m4l",
+          "operator": ">",
+          "value": 0.6554794609546661
+        }
+      ],
+      "weighted_entries": 10568.0
+    },
+    {
+      "class": 0,
+      "meaning": "NN fail",
+      "conditions_AND": [
+        {
+          "feature": "dR_rank13",
+          "operator": "<=",
+          "value": 1.6670663952827454
+        },
+        {
+          "feature": "pt1_over_m4l",
+          "operator": ">",
+          "value": 0.3488776981830597
+        },
+        {
+          "feature": "pt3_over_m4l",
+          "operator": "<=",
+          "value": 0.11108524724841118
+        }
+      ],
+      "weighted_entries": 20221.0
+    },
+    {
+      "class": 1,
+      "meaning": "NN pass",
+      "conditions_AND": [
+        {
+          "feature": "dR_rank13",
+          "operator": "<=",
+          "value": 1.6670663952827454
+        },
+        {
+          "feature": "pt1_over_m4l",
+          "operator": ">",
+          "value": 0.3488776981830597
+        },
+        {
+          "feature": "pt3_over_m4l",
+          "operator": ">",
+          "value": 0.11108524724841118
+        }
+      ],
+      "weighted_entries": 52913.0
+    },
+    {
+      "class": 0,
+      "meaning": "NN fail",
+      "conditions_AND": [
+        {
+          "feature": "dR_rank13",
+          "operator": ">",
+          "value": 1.6670663952827454
+        },
+        {
+          "feature": "dR_rank14",
+          "operator": "<=",
+          "value": 1.7297313213348389
+        },
+        {
+          "feature": "pt1_over_m4l",
+          "operator": "<=",
+          "value": 0.34194226562976837
+        }
+      ],
+      "weighted_entries": 59078.0
+    },
+    {
+      "class": 0,
+      "meaning": "NN fail",
+      "conditions_AND": [
+        {
+          "feature": "dR_rank13",
+          "operator": ">",
+          "value": 1.6670663952827454
+        },
+        {
+          "feature": "dR_rank14",
+          "operator": "<=",
+          "value": 1.7297313213348389
+        },
+        {
+          "feature": "pt1_over_m4l",
+          "operator": ">",
+          "value": 0.34194226562976837
+        }
+      ],
+      "weighted_entries": 59781.0
+    },
+    {
+      "class": 0,
+      "meaning": "NN fail",
+      "conditions_AND": [
+        {
+          "feature": "dR_rank13",
+          "operator": ">",
+          "value": 1.6670663952827454
+        },
+        {
+          "feature": "dR_rank14",
+          "operator": ">",
+          "value": 1.7297313213348389
+        },
+        {
+          "feature": "dR_rank12",
+          "operator": "<=",
+          "value": 1.5154927372932434
+        }
+      ],
+      "weighted_entries": 20412.0
+    },
+    {
+      "class": 0,
+      "meaning": "NN fail",
+      "conditions_AND": [
+        {
+          "feature": "dR_rank13",
+          "operator": ">",
+          "value": 1.6670663952827454
+        },
+        {
+          "feature": "dR_rank14",
+          "operator": ">",
+          "value": 1.7297313213348389
+        },
+        {
+          "feature": "dR_rank12",
+          "operator": ">",
+          "value": 1.5154927372932434
+        }
+      ],
+      "weighted_entries": 338629.0
+    }
+  ],
+  "interpretation": "AND within a leaf, OR across pass leaves, after median imputation. Tree splits use scikit-learn float32 feature comparisons; approximate explanation only."
+}

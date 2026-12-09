@@ -1,0 +1,381 @@
+{
+  "fold": "test",
+  "mass_GeV": 125.0,
+  "bin_width_GeV": 2.0,
+  "mass_range_GeV": [
+    80.0,
+    250.0
+  ],
+  "categories": [
+    "2011_4e",
+    "2011_2e2mu",
+    "2011_4mu",
+    "2012_4e",
+    "2012_2e2mu",
+    "2012_4mu"
+  ],
+  "models": {
+    "baseline": {
+      "observed_count": 227,
+      "z_expected": 3.6667298329829547,
+      "z_observed_125": 3.706976340982109,
+      "mu_observed_125": 1.1207783082197924,
+      "expected_null": {
+        "q": 13.444907668087207,
+        "shape": [
+          0.0,
+          0.0021659814218319973,
+          -0.0014293661269253466
+        ],
+        "x": [
+          0.0,
+          1.0453791157834063,
+          -0.0024548252816170603,
+          0.0013470082761444387,
+          -0.05034954793953625
+        ],
+        "inner_converged": true,
+        "outer_converged": true,
+        "outer_message": "Optimization terminated successfully.",
+        "evaluations": 1674
+      },
+      "observed_best": {
+        "q": 418.1460205621979,
+        "shape": [
+          0.0,
+          1.2339033073722394,
+          -0.8463116758990057
+        ],
+        "x": [
+          1.1207783082197924,
+          1.0053463182932831,
+          -1.0614459596567727,
+          0.46106268246281057,
+          -0.9778419888732393
+        ],
+        "inner_converged": true,
+        "outer_converged": true,
+        "outer_message": "Optimization terminated successfully.",
+        "evaluations": 3483
+      },
+      "observed_null": {
+        "q": 431.887694154799,
+        "shape": [
+          0.0,
+          -0.4735831288147663,
+          -0.8398449586646419
+        ],
+        "x": [
+          0.0,
+          1.0531397682643178,
+          -1.0843180441322076,
+          0.4693850347081921,
+          -1.037645406011983
+        ],
+        "inner_converged": true,
+        "outer_converged": true,
+        "outer_message": "Optimization terminated successfully.",
+        "evaluations": 1168
+      },
+      "seed_differences_in_q": {
+        "asimov_null": 5.6097952949585306e-09,
+        "observed_best": 0.018699591466713628,
+        "observed_null": 0.02182642009739766
+      },
+      "nominal_support": {
+        "signal_without_background_bins": 0,
+        "observed_without_background_bins": 0,
+        "observed_without_any_template_bins": 0
+      }
+    },
+    "pass": {
+      "observed_count": 187,
+      "z_expected": 3.7622505039445038,
+      "z_observed_125": 4.101723224421714,
+      "mu_observed_125": 1.188749399125964,
+      "expected_null": {
+        "q": 14.154528854430671,
+        "shape": [
+          0.0,
+          0.02360873245429307,
+          -0.1233434763854162
+        ],
+        "x": [
+          0.0,
+          1.0464108482063565,
+          -0.006750544279505875,
+          0.00348297397336722,
+          -0.047205454602406716
+        ],
+        "inner_converged": true,
+        "outer_converged": true,
+        "outer_message": "Optimization terminated successfully.",
+        "evaluations": 1489
+      },
+      "observed_best": {
+        "q": 386.95447201719026,
+        "shape": [
+          0.0,
+          -0.47005831938757003,
+          -1.1472071371188655
+        ],
+        "x": [
+          1.188749399125964,
+          0.9575180320150302,
+          -0.8741638473427263,
+          0.3826991380419055,
+          -1.218621168216221
+        ],
+        "inner_converged": true,
+        "outer_converged": true,
+        "outer_message": "Optimization terminated successfully.",
+        "evaluations": 1353
+      },
+      "observed_null": {
+        "q": 403.7786054269507,
+        "shape": [
+          0.0,
+          -0.49248172093357856,
+          -1.14720772870701
+        ],
+        "x": [
+          0.0,
+          1.013432993337203,
+          -0.8828265054320813,
+          0.3863838925803771,
+          -1.2892430377603679
+        ],
+        "inner_converged": true,
+        "outer_converged": true,
+        "outer_message": "Optimization terminated successfully.",
+        "evaluations": 2742
+      },
+      "seed_differences_in_q": {
+        "asimov_null": 0.0014843316835797538,
+        "observed_best": 0.019534351986237652,
+        "observed_null": 7.921548615286156e-06
+      },
+      "nominal_support": {
+        "signal_without_background_bins": 0,
+        "observed_without_background_bins": 0,
+        "observed_without_any_template_bins": 0
+      }
+    },
+    "split": {
+      "observed_count": 227,
+      "z_expected": 3.867735773465844,
+      "z_observed_125": 4.042859363995252,
+      "mu_observed_125": 1.144477252030861,
+      "expected_null": {
+        "q": 14.95938001334743,
+        "shape": [
+          0.0,
+          0.0021659814218319973,
+          -0.0014293661269253466
+        ],
+        "x": [
+          0.0,
+          1.0453699475895515,
+          -0.0024697805741774118,
+          0.0013566309068294468,
+          -0.048829048355832835
+        ],
+        "inner_converged": true,
+        "outer_converged": true,
+        "outer_message": "Optimization terminated successfully.",
+        "evaluations": 4
+      },
+      "observed_best": {
+        "q": 527.535021398035,
+        "shape": [
+          0.0,
+          -0.5190192739705384,
+          -0.9474112132450767
+        ],
+        "x": [
+          1.144477252030861,
+          1.0021248480830718,
+          -1.0787244492603145,
+          0.46668793764145106,
+          -1.2637732171178482
+        ],
+        "inner_converged": true,
+        "outer_converged": true,
+        "outer_message": "Optimization terminated successfully.",
+        "evaluations": 2828
+      },
+      "observed_null": {
+        "q": 543.8797332350791,
+        "shape": [
+          0.0,
+          -0.4914667176686036,
+          -0.9427669432148456
+        ],
+        "x": [
+          0.0,
+          1.0543638724906377,
+          -1.0806351567099781,
+          0.4675944302906902,
+          -1.329540876055072
+        ],
+        "inner_converged": true,
+        "outer_converged": true,
+        "outer_message": "Optimization terminated successfully.",
+        "evaluations": 3135
+      },
+      "seed_differences_in_q": {
+        "asimov_null": 0.0,
+        "observed_best": 0.21308071403359463,
+        "observed_null": 0.01800548925655221
+      },
+      "nominal_support": {
+        "signal_without_background_bins": 0,
+        "observed_without_background_bins": 0,
+        "observed_without_any_template_bins": 0
+      }
+    }
+  },
+  "regions": {
+    "baseline": {
+      "low_side": {
+        "observed": 65,
+        "expected": {
+          "higgs": 1.086234023262401,
+          "zz": 52.9000972111034,
+          "dy": 5.814301616380233,
+          "ttbar": 0.04650840914708
+        }
+      },
+      "peak": {
+        "observed": 15,
+        "expected": {
+          "higgs": 8.725458959977935,
+          "zz": 4.834747167622863,
+          "dy": 0.0,
+          "ttbar": 0.0
+        }
+      },
+      "high_side": {
+        "observed": 147,
+        "expected": {
+          "higgs": 0.23543951799076818,
+          "zz": 158.72324332496717,
+          "dy": 0.791957037180472,
+          "ttbar": 0.16277943201477998
+        }
+      },
+      "full": {
+        "observed": 227,
+        "expected": {
+          "higgs": 10.047132501231106,
+          "zz": 216.45808770369354,
+          "dy": 6.606258653560705,
+          "ttbar": 0.20928784116185997
+        }
+      },
+      "sidebands": {
+        "observed": 212,
+        "expected_total": 219.7605605720463,
+        "data_mc": 0.9646862906071716,
+        "ratio_68_counting_only": [
+          0.8984836168516457,
+          1.035595889188357
+        ]
+      }
+    },
+    "pass": {
+      "low_side": {
+        "observed": 36,
+        "expected": {
+          "higgs": 0.9334429905271613,
+          "zz": 27.97926631474012,
+          "dy": 5.814301616380233,
+          "ttbar": 0.04650840914708
+        }
+      },
+      "peak": {
+        "observed": 12,
+        "expected": {
+          "higgs": 7.647220515641976,
+          "zz": 3.201917917847978,
+          "dy": 0.0,
+          "ttbar": 0.0
+        }
+      },
+      "high_side": {
+        "observed": 139,
+        "expected": {
+          "higgs": 0.21440448285758612,
+          "zz": 152.3479789915951,
+          "dy": 0.791957037180472,
+          "ttbar": 0.16277943201477998
+        }
+      },
+      "full": {
+        "observed": 187,
+        "expected": {
+          "higgs": 8.795067989026723,
+          "zz": 183.52916322418324,
+          "dy": 6.606258653560705,
+          "ttbar": 0.20928784116185997
+        }
+      },
+      "sidebands": {
+        "observed": 175,
+        "expected_total": 188.29063927444253,
+        "data_mc": 0.9294142325627203,
+        "ratio_68_counting_only": [
+          0.8592242669067157,
+          1.0051162246538903
+        ]
+      }
+    },
+    "fail": {
+      "low_side": {
+        "observed": 29,
+        "expected": {
+          "higgs": 0.1527910327352398,
+          "zz": 24.92083089636305,
+          "dy": 0.0,
+          "ttbar": 0.0
+        }
+      },
+      "peak": {
+        "observed": 3,
+        "expected": {
+          "higgs": 1.0782384443359379,
+          "zz": 1.6328292497748853,
+          "dy": 0.0,
+          "ttbar": 0.0
+        }
+      },
+      "high_side": {
+        "observed": 8,
+        "expected": {
+          "higgs": 0.02103503513318208,
+          "zz": 6.375264333372052,
+          "dy": 0.0,
+          "ttbar": 0.0
+        }
+      },
+      "full": {
+        "observed": 40,
+        "expected": {
+          "higgs": 1.2520645122043597,
+          "zz": 32.92892447951,
+          "dy": 0.0,
+          "ttbar": 0.0
+        }
+      },
+      "sidebands": {
+        "observed": 37,
+        "expected_total": 31.469921297603527,
+        "data_mc": 1.175725851046777,
+        "ratio_68_counting_only": [
+          0.9833153710639285,
+          1.402531473268943
+        ]
+      }
+    }
+  }
+}

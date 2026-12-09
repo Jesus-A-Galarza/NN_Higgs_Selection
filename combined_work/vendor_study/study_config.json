@@ -1,0 +1,31 @@
+{
+  "split_seed": 42,
+  "training_seeds": [42],
+  "epochs": 150,
+  "patience": 15,
+  "max_train_per_class": 50000,
+  "match_training_budget": true,
+  "chunk_size": 100000,
+  "bootstrap_replicates": 200,
+  "bootstrap_seed": 20261105,
+  "thresholds": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+  "signal_efficiency_targets": [0.5, 0.7, 0.8, 0.9],
+  "mass_bins": {"min": 0.0, "max": 200.0, "step": 5.0},
+  "regions": {"higgs_window": [120.0, 130.0], "z_control": [76.0, 106.0]},
+  "primary_region": "higgs_window",
+  "paper_cuts": {
+    "electron_pt_min": 7.0,
+    "muon_pt_min": 5.0,
+    "electron_abs_eta_max": 2.5,
+    "muon_abs_eta_max": 2.4,
+    "z1_mass_min": 40.0,
+    "z1_mass_max": 120.0,
+    "z2_mass_min": 12.0,
+    "z2_mass_max": 120.0,
+    "four_lepton_mass_min": 100.0
+  },
+  "event_weight_column": null,
+  "sample_weights_csv": null,
+  "export_full_datasets": false,
+  "surrogate_depth": 3
+}

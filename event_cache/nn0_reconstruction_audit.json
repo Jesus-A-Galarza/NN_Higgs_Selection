@@ -1,0 +1,17 @@
+{
+  "n_validation": 199869,
+  "input_max_difference": 4.405364961712621e-13,
+  "score_max_difference": 1.3572476476042539e-14,
+  "score_mean_absolute_difference": 2.80278652851131e-16,
+  "best_epoch": 149,
+  "budget_per_class": 48345,
+  "verified_against_original_scores": true,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "policy": "Reuse old score thresholds only if saved validation scores agree to 1e-7."
+}

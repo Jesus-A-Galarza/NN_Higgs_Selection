@@ -1,0 +1,89 @@
+{
+  "paper": {
+    "signal_fraction": 0.21352836396074967,
+    "signal_yield": 8.327606194469237,
+    "background_yield": 30.67239380553076,
+    "q0_fixed_templates": 5.636652599746185,
+    "local_Z_asymptotic_fixed_templates": 2.3741635579180693,
+    "total_observed": 39,
+    "signal_profile_interval_delta_deviance_1": [
+      4.380254596512128,
+      12.98975755434441
+    ],
+    "fit_range_GeV": [
+      110,
+      160
+    ],
+    "signal_mass_hypothesis_GeV": 125,
+    "background_model": "Combined test MC shape, original physical relative weights; free total background yield.",
+    "uncertainty_scope": "Data profile only, nominal MC templates fixed. Not a full systematic significance."
+  },
+  "reference_nn0": {
+    "signal_fraction": 0.25749925771530846,
+    "signal_yield": 5.664983669736786,
+    "background_yield": 16.335016330263215,
+    "q0_fixed_templates": 3.7383940548621695,
+    "local_Z_asymptotic_fixed_templates": 1.933492708768815,
+    "total_observed": 22,
+    "signal_profile_interval_delta_deviance_1": [
+      2.4504835466337034,
+      9.574461711476978
+    ],
+    "fit_range_GeV": [
+      110,
+      160
+    ],
+    "signal_mass_hypothesis_GeV": 125,
+    "background_model": "Combined test MC shape, original physical relative weights; free total background yield.",
+    "uncertainty_scope": "Data profile only, nominal MC templates fixed. Not a full systematic significance."
+  },
+  "proposed": {
+    "signal_fraction": 0.37366157118620863,
+    "signal_yield": 8.967877708469008,
+    "background_yield": 15.032122291530994,
+    "q0_fixed_templates": 8.987988957156148,
+    "local_Z_asymptotic_fixed_templates": 2.997997491185766,
+    "total_observed": 24,
+    "signal_profile_interval_delta_deviance_1": [
+      5.3949715476197815,
+      13.217268607598637
+    ],
+    "fit_range_GeV": [
+      110,
+      160
+    ],
+    "signal_mass_hypothesis_GeV": 125,
+    "background_model": "Combined test MC shape, original physical relative weights; free total background yield.",
+    "uncertainty_scope": "Data profile only, nominal MC templates fixed. Not a full systematic significance.",
+    "conditional_multinomial_null_toys": {
+      "toys": 200000,
+      "exceedances": 265,
+      "p_plus_one": 0.0013299933500332498,
+      "local_Z_equivalent": 3.0045218295853333,
+      "p_simulation_95_interval": [
+        0.0011703453978212854,
+        0.0014943853275400257
+      ],
+      "conditions": "Fixed nominal shapes, fixed observed total, nonnegative signal fraction, no mass scan."
+    },
+    "conditional_fit_quality": {
+      "deviance": 10.515843335669965,
+      "p_parametric_multinomial_approx": 0.9377412451750965,
+      "toys": 50000,
+      "note": "Fitted-model parametric bootstrap; fixed MC shapes."
+    },
+    "MC_template_sensitivity": {
+      "variations": 1000,
+      "signal_yield_16_84_range": [
+        8.53491613539759,
+        9.366683780949266
+      ],
+      "sqrt_q0_16_84_range": [
+        2.78428105038739,
+        3.202636515382479
+      ],
+      "method": "Correlated Gaussian raw-template variations for signal/ZZ, nonnegative clipping; moment-matched gamma variations for DY/ttbar.",
+      "limitations": "Diagnostic sensitivity only. Not a profiled nuisance likelihood or a total significance. Empty MC bins remain empty and missing physical processes are not modeled."
+    }
+  }
+}

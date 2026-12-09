@@ -1,0 +1,17 @@
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
+/.env
+/.env.local
+
+/raw_input/
+/event_cache/*.pkl
+/combined_work/histogram.so
+/extensions/rejected_region/mc_with_rejected_mask.npz
+/extensions/angular/angular_candidates.pkl
+/extensions/angular/angular_four_vectors.npz

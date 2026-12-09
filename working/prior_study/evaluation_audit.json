@@ -1,0 +1,17 @@
+{
+  "frozen_rule_sha256": "e448008eb17a6fcf87c60da661cc381fcec22fdbb00cb7c48ec343c988807094",
+  "training_signature": "e5e69fc7096626bbda71c473bdc90cd80a330964042ddd7ffb0b0efc30ca7eb6",
+  "test_entries": 199869,
+  "collision_entries": 1970,
+  "evaluated_rules": [
+    "paper",
+    "reference_nn0",
+    "proposed"
+  ],
+  "optimization_performed": false,
+  "weight_convention": "Same L*sigma/N_generated weights on test subset; MC sums are not full-luminosity rates.",
+  "mass_template_collision_count_note": "Collision counts appear exactly once per selection/bin, in process=data rows.",
+  "template_uncertainty_note": "NPZ matrices retain covariance between mass bins for entries sharing an event group.",
+  "control_uncertainty_note": "Group-statistical sums and delta-method efficiency variances are stored; no systematic uncertainty added.",
+  "next_step": "Inspect independent test and controls; fit the selected collision spectrum with signal/background templates."
+}
